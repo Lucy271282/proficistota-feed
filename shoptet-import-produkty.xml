@@ -124,7 +124,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>3293</VALUE>
+          <VALUE>3292</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -380,7 +380,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>12934</VALUE>
+          <VALUE>13034</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -445,7 +445,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1384</VALUE>
+          <VALUE>1380</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -1787,7 +1787,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>2169</VALUE>
+          <VALUE>2199</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -5626,7 +5626,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>18695</VALUE>
+          <VALUE>18691</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -5754,7 +5754,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>73</VALUE>
+          <VALUE>113</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -9161,7 +9161,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>6254</VALUE>
+          <VALUE>6253</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -9225,7 +9225,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>13</VALUE>
+          <VALUE>12</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -9724,6 +9724,70 @@
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
           <VALUE>90</VALUE>
+        </WAREHOUSE>
+      </WAREHOUSES>
+    </STOCK>
+    <AVAILABILITY>Na sklade</AVAILABILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>HP Utierky CF Maxi 2vr, Ø 19 cm, 110 m, celulóza, 6 ks</NAME>
+    <SHORT_DESCRIPTION>Papierová utierka v role, dvojvrstvový, návin 110 m, balenie 6 ks. Savé a pevné — poradia si s rozliatymi tekutinami aj mastnotou.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Utierky CF MAXI 19cm 2vr 110m celulóza 6ks je papierová utierka v role s návinom 110 m, v balení 6 ks. Dvojvrstvový papier dobre saje a nerozpadne sa hneď po navlhčení.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Na čo ich využijete&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Na utretie rozliatych tekutín, mastnoty z pracovnej dosky, osušenie rúk aj umytého riadu. Väčší priemer rolky znamená menej častú výmenu, čo ocenia prevádzky s vysokou spotrebou.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Balenie a spotreba&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Návin 110 m vystačí na dlhšie obdobie a znižuje cenu za jedno použitie. Rolka sa dá vložiť do zásobníka alebo použiť voľne.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vlastnosti:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;2-vrstvové&lt;/li&gt;
+&lt;li&gt;Návin 110 m&lt;/li&gt;
+&lt;li&gt;Balenie 6 ks&lt;/li&gt;
+&lt;li&gt;Materiál: celulóza&lt;/li&gt;
+&lt;li&gt;Savé a pevné aj po navlhčení&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Vrstvy:&lt;/strong&gt; 2-vrstvový&lt;br&gt;&lt;strong&gt;Návin:&lt;/strong&gt; 110 m&lt;br&gt;&lt;strong&gt;Balenie:&lt;/strong&gt; 6 ks&lt;br&gt;&lt;strong&gt;Materiál:&lt;/strong&gt; celulóza&lt;/p&gt;</DESCRIPTION>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CODE>-PC49640280023132140</CODE>
+    <EAN>8586028380697,8586025680189</EAN>
+    <CATEGORIES>
+      <CATEGORY>Papierový program &gt; Papierové utierky a obrúsky</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/g/g6a2330b547e80-hf-20260605-202032-2d10b7d7-1d54-4a19-a4f5-71899ebdff8b.png</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY>
+        <NAME>Počet kusov na palete</NAME>
+        <VALUE>44</VALUE>
+      </TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <RELATED_PRODUCTS>
+      <CODE>-PC49540280023131716</CODE>
+      <CODE>-PC49540280023131655</CODE>
+      <CODE>-PC49540280023141883</CODE>
+    </RELATED_PRODUCTS>
+    <ALTERNATIVE_PRODUCTS>
+      <CODE>-PC49540280023132046</CODE>
+      <CODE>-PC49540280023132058</CODE>
+      <CODE>-PC49540280023132106</CODE>
+      <CODE>-PC49540280023132108</CODE>
+      <CODE>-PC49540280023132164</CODE>
+    </ALTERNATIVE_PRODUCTS>
+    <FLAGS>
+      <FLAG>
+        <CODE>new</CODE>
+        <ACTIVE>0</ACTIVE>
+      </FLAG>
+    </FLAGS>
+    <VISIBILITY>visible</VISIBILITY>
+    <CURRENCY>EUR</CURRENCY>
+    <PRICE>16.49</PRICE>
+    <STOCK>
+      <WAREHOUSES>
+        <WAREHOUSE>
+          <NAME>Predvolený sklad</NAME>
+          <VALUE>179</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -12092,7 +12156,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>259</VALUE>
+          <VALUE>151</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -14270,7 +14334,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>417</VALUE>
+          <VALUE>416</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -19471,7 +19535,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>19721</VALUE>
+          <VALUE>19719</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -20105,7 +20169,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>71875</VALUE>
+          <VALUE>71915</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -20233,7 +20297,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>25363</VALUE>
+          <VALUE>25357</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -20297,7 +20361,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>18554</VALUE>
+          <VALUE>18584</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -21172,7 +21236,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>697</VALUE>
+          <VALUE>695</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -25530,7 +25594,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>76</VALUE>
+          <VALUE>75</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -26222,7 +26286,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>21495</VALUE>
+          <VALUE>21492</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -61325,7 +61389,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>18</VALUE>
+          <VALUE>15</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -62148,6 +62212,70 @@ Francúzsko</DESCRIPTION>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
           <VALUE>403</VALUE>
+        </WAREHOUSE>
+      </WAREHOUSES>
+    </STOCK>
+    <AVAILABILITY>Na sklade</AVAILABILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>HP NOLVIX tekuté mydlo Lotus Flower 5 L (NOL0510)</NAME>
+    <SHORT_DESCRIPTION>Tekuté mydlo na ruky, balenie 5 l. Šetrne umyje pokožku rúk a zanechá ju čistú bez pocitu stiahnutia.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;NOLVIX tekuté mydlo Lotus Flower 5 l je tekuté mydlo na ruky v balení 5 l. Šetrne umyje pokožku rúk a zanechá ju čistú bez pocitu stiahnutia.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Použitie&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Vhodné do dávkovača na umývadle v domácnosti aj v prevádzke.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Balenie&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Veľké zásobové balenie je určené pre prevádzky s vysokou spotrebou — cena za liter je nižšia než pri malých baleniach.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vlastnosti:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Balenie 5 l&lt;/li&gt;
+&lt;li&gt;Tekuté mydlo na ruky&lt;/li&gt;
+&lt;li&gt;Veľké zásobové balenie&lt;/li&gt;
+&lt;li&gt;Pre domácnosti aj prevádzky&lt;/li&gt;
+&lt;li&gt;Pred použitím si prečítajte etiketu a informácie o výrobku&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Objem:&lt;/strong&gt; 5 l&lt;/p&gt;</DESCRIPTION>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CODE>-PC49540280023141858</CODE>
+    <EAN>8586028383643</EAN>
+    <CATEGORIES>
+      <CATEGORY>Osobná hygiena a kozmetika &gt; Starostlivosť o telo</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/e/e6a3d7e4e51eef-nolvix-5-l-canister-liquid-soap-lotus-flower.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY>
+        <NAME>Počet kusov v kartóne</NAME>
+        <VALUE>1</VALUE>
+      </TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <RELATED_PRODUCTS>
+      <CODE>-PC49540280023141883</CODE>
+      <CODE>-PC49540280023132100</CODE>
+      <CODE>-PC49540280023131749</CODE>
+    </RELATED_PRODUCTS>
+    <ALTERNATIVE_PRODUCTS>
+      <CODE>-PC49540280023141850</CODE>
+      <CODE>-PC49540280023141849</CODE>
+      <CODE>-PC49540280023141863</CODE>
+      <CODE>-PC49540280023131619</CODE>
+      <CODE>-PC49540280023131837</CODE>
+    </ALTERNATIVE_PRODUCTS>
+    <FLAGS>
+      <FLAG>
+        <CODE>new</CODE>
+        <ACTIVE>0</ACTIVE>
+      </FLAG>
+    </FLAGS>
+    <VISIBILITY>visible</VISIBILITY>
+    <CURRENCY>EUR</CURRENCY>
+    <PRICE>4.30</PRICE>
+    <STOCK>
+      <WAREHOUSES>
+        <WAREHOUSE>
+          <NAME>Predvolený sklad</NAME>
+          <VALUE>274</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -64367,7 +64495,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>4864</VALUE>
+          <VALUE>4874</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -64431,7 +64559,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>4976</VALUE>
+          <VALUE>5026</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -64495,7 +64623,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>4244</VALUE>
+          <VALUE>4274</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -64559,7 +64687,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>4694</VALUE>
+          <VALUE>4704</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -70511,7 +70639,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>6552</VALUE>
+          <VALUE>6544</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
