@@ -6507,6 +6507,70 @@
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <NAME>HP Pulirapid čistič na vodný kameň 750 ml - modrý</NAME>
+    <SHORT_DESCRIPTION>Odstraňovač vodného kameňa, balenie 750 ml. Rozpúšťa vodný kameň a vápenaté usadeniny z batérií, sanity aj spotrebičov.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Pulirapid čistič na vodný kameň 750 ml - modrý je odstraňovač vodného kameňa v balení 750 ml. Rozpúšťa vodný kameň a vápenaté usadeniny z batérií, sanity aj spotrebičov.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Použitie&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Nechajte pôsobiť a opláchnite. Nepoužívajte na povrchy citlivé na kyseliny.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Balenie&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Balenie je určené na bežnú spotrebu v domácnosti aj v menšej prevádzke.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vlastnosti:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Balenie 750 ml&lt;/li&gt;
+&lt;li&gt;Odstraňovač vodného kameňa&lt;/li&gt;
+&lt;li&gt;Pre domácnosti aj prevádzky&lt;/li&gt;
+&lt;li&gt;Pred použitím si prečítajte etiketu a informácie o výrobku&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Objem:&lt;/strong&gt; 750 ml&lt;/p&gt;</DESCRIPTION>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CODE>-PC49540280023132061</CODE>
+    <EAN>8002295016508,08002295801128</EAN>
+    <CATEGORIES>
+      <CATEGORY>Čistiace prostriedky &gt; WC, kúpeľňa a sanita</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/5/56936ecc93b9d3-230015-pulirapid-anticalcare-750ml.jpeg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY>
+        <NAME>Počet kusov na palete</NAME>
+        <VALUE>800</VALUE>
+      </TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <RELATED_PRODUCTS>
+      <CODE>-PC49540280023132225</CODE>
+      <CODE>-PC49540280023141883</CODE>
+      <CODE>-PC49540280023132058</CODE>
+      <CODE>-PC49540280023131649</CODE>
+    </RELATED_PRODUCTS>
+    <ALTERNATIVE_PRODUCTS>
+      <CODE>-PC49540280023132062</CODE>
+      <CODE>-PC49540280023132063</CODE>
+      <CODE>-PC49540280023132064</CODE>
+      <CODE>-PC495402800231254</CODE>
+      <CODE>-PC49540280023131616</CODE>
+    </ALTERNATIVE_PRODUCTS>
+    <FLAGS>
+      <FLAG>
+        <CODE>new</CODE>
+        <ACTIVE>0</ACTIVE>
+      </FLAG>
+    </FLAGS>
+    <VISIBILITY>visible</VISIBILITY>
+    <CURRENCY>EUR</CURRENCY>
+    <PRICE>3.38</PRICE>
+    <STOCK>
+      <WAREHOUSES>
+        <WAREHOUSE>
+          <NAME>Predvolený sklad</NAME>
+          <VALUE>455</VALUE>
+        </WAREHOUSE>
+      </WAREHOUSES>
+    </STOCK>
+    <AVAILABILITY>Na sklade</AVAILABILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <NAME>HP Pulirapid čistič na vodný kameň s octom 750 ml - ružový</NAME>
     <SHORT_DESCRIPTION>Odstraňovač vodného kameňa, balenie 750 ml. Rozpúšťa vodný kameň a vápenaté usadeniny z batérií, sanity aj spotrebičov.</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Pulirapid čistič na vodný kameň s octom 750 ml - ružový je odstraňovač vodného kameňa v balení 750 ml. Rozpúšťa vodný kameň a vápenaté usadeniny z batérií, sanity aj spotrebičov.&lt;/p&gt;
