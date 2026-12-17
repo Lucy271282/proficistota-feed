@@ -60,7 +60,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1715</VALUE>
+          <VALUE>1531</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -124,7 +124,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1070</VALUE>
+          <VALUE>1049</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -188,7 +188,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>25667</VALUE>
+          <VALUE>25525</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -313,7 +313,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>3809</VALUE>
+          <VALUE>3199</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -377,7 +377,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>10174</VALUE>
+          <VALUE>9834</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -442,7 +442,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>5397</VALUE>
+          <VALUE>5310</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -570,7 +570,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>14225</VALUE>
+          <VALUE>14016</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -955,7 +955,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>56391</VALUE>
+          <VALUE>56283</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -1146,7 +1146,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>19737</VALUE>
+          <VALUE>19517</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -1212,7 +1212,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>3038</VALUE>
+          <VALUE>2998</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -1405,7 +1405,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>9983</VALUE>
+          <VALUE>9883</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -1468,7 +1468,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>99186</VALUE>
+          <VALUE>99086</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -1531,7 +1531,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>89752</VALUE>
+          <VALUE>89652</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -1594,7 +1594,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>69628</VALUE>
+          <VALUE>68928</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -1723,7 +1723,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>434</VALUE>
+          <VALUE>34</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -1784,7 +1784,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1602</VALUE>
+          <VALUE>1566</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -1845,7 +1845,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>3558</VALUE>
+          <VALUE>3462</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -1908,7 +1908,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1897</VALUE>
+          <VALUE>1877</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -2276,7 +2276,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>8087</VALUE>
+          <VALUE>8057</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -2341,7 +2341,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1907</VALUE>
+          <VALUE>1887</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -2597,7 +2597,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1508</VALUE>
+          <VALUE>1458</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -2789,67 +2789,6 @@
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>HP Fixinela Desi proti plesni 500 ml MR</NAME>
-    <SHORT_DESCRIPTION>Fixinela Desi proti plesni 500 ml — fungicídny prípravok proti plesniam, balenie 500 ml s rozprašovačom. Likviduje plesne na stenách, v škárach, na silikóne aj na omietke a zároveň zosvetľuje čierne škvrny.</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Fixinela Desi proti plesni 500 ml je fungicídny prípravok proti plesniam v balení 500 ml s rozprašovačom. Patrí do radu Fixinela, ktorý sa dlhodobo osvedčil pri odolných nečistotách v domácnosti aj v prevádzke.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Účinok&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Likviduje plesne na stenách, v škárach, na silikóne aj na omietke a zároveň zosvetľuje čierne škvrny.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Použitie&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Nastriekajte na napadnuté miesto, nechajte pôsobiť podľa návodu a opláchnite. Zabezpečte vetranie a chráňte si oči a pokožku.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vlastnosti:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Balenie 500 ml s rozprašovačom&lt;/li&gt;
-&lt;li&gt;Fungicídny prípravok proti plesniam&lt;/li&gt;
-&lt;li&gt;Na odolné nečistoty&lt;/li&gt;
-&lt;li&gt;Pre domácnosti aj prevádzky&lt;/li&gt;
-&lt;li&gt;Rad Fixinela&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Balenie:&lt;/strong&gt; 500 ml s rozprašovačom&lt;br&gt;&lt;strong&gt;Rad:&lt;/strong&gt; Fixinela&lt;br&gt;&lt;strong&gt;Určenie:&lt;/strong&gt; fungicídny prípravok proti plesniam&lt;/p&gt;</DESCRIPTION>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CODE>-PC49540280023131765</CODE>
-    <EAN>8585003912298</EAN>
-    <CATEGORIES>
-      <CATEGORY>Čistiace prostriedky &gt; Dezinfekcia a bielidlá</CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/y/y6936ecbfa8e04-6667-800x800.webp</IMAGE>
-    </IMAGES>
-    <TEXT_PROPERTIES>
-      <TEXT_PROPERTY>
-        <NAME>Počet kusov v kartóne</NAME>
-        <VALUE>12</VALUE>
-      </TEXT_PROPERTY>
-    </TEXT_PROPERTIES>
-    <RELATED_PRODUCTS>
-      <CODE>-PC49540280023141883</CODE>
-      <CODE>-PC49540280023132058</CODE>
-      <CODE>-PC49540280023131749</CODE>
-    </RELATED_PRODUCTS>
-    <ALTERNATIVE_PRODUCTS>
-      <CODE>-PC49540280023131946</CODE>
-      <CODE>-PC49540280023141822</CODE>
-    </ALTERNATIVE_PRODUCTS>
-    <FLAGS>
-      <FLAG>
-        <CODE>new</CODE>
-        <ACTIVE>0</ACTIVE>
-      </FLAG>
-    </FLAGS>
-    <VISIBILITY>visible</VISIBILITY>
-    <CURRENCY>EUR</CURRENCY>
-    <PRICE>2.71</PRICE>
-    <STOCK>
-      <WAREHOUSES>
-        <WAREHOUSE>
-          <NAME>Predvolený sklad</NAME>
-          <VALUE>113</VALUE>
-        </WAREHOUSE>
-      </WAREHOUSES>
-    </STOCK>
-    <AVAILABILITY>Na sklade</AVAILABILITY>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>HP Lopatka s metličkou Economy Set</NAME>
     <SHORT_DESCRIPTION>Lopatka na smeti — na pozbieranie zametených nečistôt. Gumový okraj dosadne tesne na podlahu, takže na nej nezostane pruh prachu.</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Lopatka s metličkou Economy Set, mix farieb je lopatka na smeti — na pozbieranie zametených nečistôt.&lt;/p&gt;
@@ -2904,7 +2843,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>690</VALUE>
+          <VALUE>654</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -2968,7 +2907,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>2585</VALUE>
+          <VALUE>2573</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -3031,7 +2970,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1885</VALUE>
+          <VALUE>1875</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -3095,7 +3034,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>79744</VALUE>
+          <VALUE>78804</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -3161,7 +3100,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1248</VALUE>
+          <VALUE>1116</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -3288,7 +3227,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>601</VALUE>
+          <VALUE>581</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -3352,7 +3291,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1923</VALUE>
+          <VALUE>1893</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -3543,7 +3482,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>94</VALUE>
+          <VALUE>89</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -3672,7 +3611,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>19398</VALUE>
+          <VALUE>16378</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -3733,7 +3672,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>660</VALUE>
+          <VALUE>630</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -3797,7 +3736,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1323</VALUE>
+          <VALUE>1221</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -3862,7 +3801,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>195</VALUE>
+          <VALUE>194</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -3990,7 +3929,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>9636</VALUE>
+          <VALUE>9626</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -4055,7 +3994,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>621</VALUE>
+          <VALUE>549</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -4748,7 +4687,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>5793</VALUE>
+          <VALUE>5785</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -5069,70 +5008,6 @@
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>HP Sanitiz alkoholová dezinfekcia na ruky, 5 L</NAME>
-    <SHORT_DESCRIPTION>Dezinfekcia na ruky, balenie 5 l. Znižuje počet mikroorganizmov na pokožke rúk bez potreby vody.</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Sanitiz dezinfekcia na ruky, 5 l je dezinfekcia na ruky v balení 5 l. Znižuje počet mikroorganizmov na pokožke rúk bez potreby vody.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Použitie&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Naneste na suché ruky a rozotrite. Riaďte sa dobou pôsobenia uvedenou na obale.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Balenie&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Veľké zásobové balenie je určené pre prevádzky s vysokou spotrebou — cena za liter je nižšia než pri malých baleniach.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vlastnosti:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Balenie 5 l&lt;/li&gt;
-&lt;li&gt;Dezinfekcia na ruky&lt;/li&gt;
-&lt;li&gt;Veľké zásobové balenie&lt;/li&gt;
-&lt;li&gt;Pre domácnosti aj prevádzky&lt;/li&gt;
-&lt;li&gt;Pred použitím si prečítajte etiketu a informácie o výrobku&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Objem:&lt;/strong&gt; 5 l&lt;/p&gt;</DESCRIPTION>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CODE>-PC49540280023132044</CODE>
-    <EAN>8591522314352</EAN>
-    <CATEGORIES>
-      <CATEGORY>Osobná hygiena a kozmetika &gt; Starostlivosť o telo</CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/f/f69b2b0011b020-hf-20260312-121944-41710c92-86c6-49e8-9d83-6e70facd6cff.png</IMAGE>
-    </IMAGES>
-    <TEXT_PROPERTIES>
-      <TEXT_PROPERTY>
-        <NAME>Počet kusov v kartóne</NAME>
-        <VALUE>3</VALUE>
-      </TEXT_PROPERTY>
-    </TEXT_PROPERTIES>
-    <RELATED_PRODUCTS>
-      <CODE>-PC49540280023141883</CODE>
-      <CODE>-PC49540280023132058</CODE>
-      <CODE>-PC49540280023132046</CODE>
-    </RELATED_PRODUCTS>
-    <ALTERNATIVE_PRODUCTS>
-      <CODE>-PC49540280023131623</CODE>
-      <CODE>-PC49540280023131800</CODE>
-      <CODE>-PC49540280023131916</CODE>
-      <CODE>-PC49540280023131920</CODE>
-      <CODE>-PC49540280023132001</CODE>
-    </ALTERNATIVE_PRODUCTS>
-    <FLAGS>
-      <FLAG>
-        <CODE>new</CODE>
-        <ACTIVE>0</ACTIVE>
-      </FLAG>
-    </FLAGS>
-    <VISIBILITY>visible</VISIBILITY>
-    <CURRENCY>EUR</CURRENCY>
-    <PRICE>16.11</PRICE>
-    <STOCK>
-      <WAREHOUSES>
-        <WAREHOUSE>
-          <NAME>Predvolený sklad</NAME>
-          <VALUE>11</VALUE>
-        </WAREHOUSE>
-      </WAREHOUSES>
-    </STOCK>
-    <AVAILABILITY>Na sklade</AVAILABILITY>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>HP Kuchynská utierka bavlnená 50 x 70 cm, 60 g, zelená, 10 ks</NAME>
     <SHORT_DESCRIPTION>Bavlnené kuchynské utierky, rozmer 50 × 70 cm, balenie 10 ks. Savé, prateľné a opakovane použiteľné — na utieranie riadu aj rúk.</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Kuchynská utierka bavlnená zelená 50 x 70 cm, 60 g, 10 ks sú bavlnené utierky do kuchyne s rozmerom 50 × 70 cm, v balení 10 ks. Bavlna dobre saje a nezanecháva na riade vlákna.&lt;/p&gt;
@@ -5245,7 +5120,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>2665</VALUE>
+          <VALUE>2585</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -5427,7 +5302,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>13218</VALUE>
+          <VALUE>13188</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -5492,7 +5367,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>224</VALUE>
+          <VALUE>168</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -5556,7 +5431,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>240</VALUE>
+          <VALUE>233</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -5619,7 +5494,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>735</VALUE>
+          <VALUE>685</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -5804,7 +5679,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>5057</VALUE>
+          <VALUE>6317</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -5923,7 +5798,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>2021</VALUE>
+          <VALUE>1973</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -5987,7 +5862,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>155</VALUE>
+          <VALUE>146</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -6115,7 +5990,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1483</VALUE>
+          <VALUE>1479</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -6308,7 +6183,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>946</VALUE>
+          <VALUE>898</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -6372,7 +6247,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>12077</VALUE>
+          <VALUE>10205</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -6436,7 +6311,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>11946</VALUE>
+          <VALUE>11909</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -6759,7 +6634,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>175</VALUE>
+          <VALUE>173</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -7381,7 +7256,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>668</VALUE>
+          <VALUE>468</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -7823,7 +7698,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>97</VALUE>
+          <VALUE>92</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -8252,7 +8127,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>2090</VALUE>
+          <VALUE>2042</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -8311,7 +8186,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>2264</VALUE>
+          <VALUE>2214</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -8371,7 +8246,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1389</VALUE>
+          <VALUE>1349</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -8435,7 +8310,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>3063</VALUE>
+          <VALUE>3153</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -8500,7 +8375,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>6701</VALUE>
+          <VALUE>6401</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -8565,7 +8440,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>377</VALUE>
+          <VALUE>177</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -9257,7 +9132,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>336</VALUE>
+          <VALUE>435</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -9321,7 +9196,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>472</VALUE>
+          <VALUE>428</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -9514,7 +9389,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>300</VALUE>
+          <VALUE>225</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -9580,7 +9455,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>493</VALUE>
+          <VALUE>473</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -9906,7 +9781,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>515</VALUE>
+          <VALUE>509</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -9972,6 +9847,70 @@
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
           <VALUE>418</VALUE>
+        </WAREHOUSE>
+      </WAREHOUSES>
+    </STOCK>
+    <AVAILABILITY>Na sklade</AVAILABILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>HP Mop bavlnený Basic kapsový 40 cm</NAME>
+    <SHORT_DESCRIPTION>Mop z bavlny, šírka 40 cm, uchytenie kapsový. Bavlna dobre naberie a udrží vodu, takže mop pokryje väčšiu plochu na jedno namočenie.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Mop bavlnený Basic kapsový 40 cm je mop na mokré stieranie podláh so šírkou 40 cm. Bavlna dobre naberie a udrží vodu, takže mop pokryje väčšiu plochu na jedno namočenie.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Uchytenie na držiak&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Kapsový mop sa navlečie na držiak vreckami na oboch koncoch — drží pevne a nepodsúva sa.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Údržba a životnosť&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Mop po použití vyperte (bez aviváže, tá znižuje savosť) a nechajte vyschnúť. Vďaka praniu vydrží podstatne dlhšie než jednorazové utierky.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vlastnosti:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Šírka 40 cm&lt;/li&gt;
+&lt;li&gt;Materiál: bavlny&lt;/li&gt;
+&lt;li&gt;Uchytenie: kapsový&lt;/li&gt;
+&lt;li&gt;Prateľný a opakovane použiteľný&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Šírka:&lt;/strong&gt; 40 cm&lt;/p&gt;</DESCRIPTION>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CODE>-PC49540280023132154</CODE>
+    <EAN>2008218403031</EAN>
+    <CATEGORIES>
+      <CATEGORY>Upratovacie pomôcky &gt; Mopy a príslušenstvo</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/u/u695915496065b-baumwollmopp-professional.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY>
+        <NAME>Počet kusov v kartóne</NAME>
+        <VALUE>60</VALUE>
+      </TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <RELATED_PRODUCTS>
+      <CODE>-PC49540280023133281</CODE>
+      <CODE>-PC49540280023132175</CODE>
+      <CODE>-PC49540280023132093</CODE>
+      <CODE>-PC49540280023132103</CODE>
+    </RELATED_PRODUCTS>
+    <ALTERNATIVE_PRODUCTS>
+      <CODE>-PC49540280023132155</CODE>
+      <CODE>-PC49540280023131669</CODE>
+      <CODE>-PC49540280023131670</CODE>
+      <CODE>-PC49540280023131722</CODE>
+      <CODE>-PC49540280023131723</CODE>
+    </ALTERNATIVE_PRODUCTS>
+    <FLAGS>
+      <FLAG>
+        <CODE>new</CODE>
+        <ACTIVE>0</ACTIVE>
+      </FLAG>
+    </FLAGS>
+    <VISIBILITY>visible</VISIBILITY>
+    <CURRENCY>EUR</CURRENCY>
+    <PRICE>2.55</PRICE>
+    <STOCK>
+      <WAREHOUSES>
+        <WAREHOUSE>
+          <NAME>Predvolený sklad</NAME>
+          <VALUE>1390</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -10541,7 +10480,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>32</VALUE>
+          <VALUE>22</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -10988,7 +10927,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>2089</VALUE>
+          <VALUE>2017</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -11821,7 +11760,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>3398</VALUE>
+          <VALUE>3133</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -12136,7 +12075,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>47</VALUE>
+          <VALUE>37</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -12200,7 +12139,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>11</VALUE>
+          <VALUE>251</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -12327,7 +12266,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>20085</VALUE>
+          <VALUE>19925</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -12390,7 +12329,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>17827</VALUE>
+          <VALUE>16956</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -12519,7 +12458,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>3584</VALUE>
+          <VALUE>3572</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -12585,7 +12524,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1374</VALUE>
+          <VALUE>1294</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -12713,7 +12652,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>11100</VALUE>
+          <VALUE>11050</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -13416,71 +13355,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>92</VALUE>
-        </WAREHOUSE>
-      </WAREHOUSES>
-    </STOCK>
-    <AVAILABILITY>Na sklade</AVAILABILITY>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>HP Fre-Pro WAVE 2 pisoárove sitko Cucumber Melon, 2 ks</NAME>
-    <SHORT_DESCRIPTION>Vonné pisoárové sitko FRE-PRO Wave 2 Cucumber Melon, balenie 2 ks. Obmedzuje rozstrek moču, chráni odtok pred upchatím a uvoľňuje čistú vôňu uhorky a melónu.</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;FRE-PRO Wave 2 Cucumber Melon je vonné pisoárové sitko v balení 2 ks. Tvarovaný povrch tlmí dopad prúdu a obmedzuje rozstrek mimo pisoár, takže podlaha okolo zostáva čistejšia.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ochrana odtoku&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Sitko zachytáva nedopalky, papier a hrubé nečistoty, ktoré by inak upchali odtok. Údržba pisoára je vďaka tomu jednoduchšia a menej častá.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vôňa a výdrž&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Sitko uvoľňuje čistú vôňu uhorky a melónu a potláča pachy priamo pri zdroji. Dvojbalenie vystačí na dva pisoáre alebo na dlhšie obdobie.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vlastnosti:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Balenie 2 ks&lt;/li&gt;
-&lt;li&gt;Rad Wave 2&lt;/li&gt;
-&lt;li&gt;Obmedzuje rozstrek moču&lt;/li&gt;
-&lt;li&gt;Chráni odtok pred upchatím&lt;/li&gt;
-&lt;li&gt;Vôňa Cucumber Melon&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Balenie:&lt;/strong&gt; 2 ks&lt;br&gt;&lt;strong&gt;Vôňa:&lt;/strong&gt; Cucumber Melon&lt;br&gt;&lt;strong&gt;Rad:&lt;/strong&gt; FRE-PRO Wave 2&lt;br&gt;&lt;strong&gt;Určenie:&lt;/strong&gt; pisoáre&lt;/p&gt;</DESCRIPTION>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CODE>-PC49540280023132242</CODE>
-    <EAN>8594194890162</EAN>
-    <CATEGORIES>
-      <CATEGORY>Čistiace prostriedky &gt; WC, kúpeľňa a sanita</CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/a/a6a2457a578396-hf-20260606-172127-b77cfc0d-1e08-449e-929a-c234cf9a23b7.png</IMAGE>
-    </IMAGES>
-    <TEXT_PROPERTIES>
-      <TEXT_PROPERTY>
-        <NAME>Počet kusov v kartóne</NAME>
-        <VALUE>50</VALUE>
-      </TEXT_PROPERTY>
-    </TEXT_PROPERTIES>
-    <RELATED_PRODUCTS>
-      <CODE>-PC49540280023131649</CODE>
-      <CODE>-PC49540280023141883</CODE>
-      <CODE>-PC49540280023131850</CODE>
-    </RELATED_PRODUCTS>
-    <ALTERNATIVE_PRODUCTS>
-      <CODE>-PC49540280023132241</CODE>
-      <CODE>-PC49540280023132243</CODE>
-      <CODE>-PC49540280023141846</CODE>
-      <CODE>-PC49540280023131976</CODE>
-      <CODE>-PC49540280023132190</CODE>
-    </ALTERNATIVE_PRODUCTS>
-    <FLAGS>
-      <FLAG>
-        <CODE>new</CODE>
-        <ACTIVE>0</ACTIVE>
-      </FLAG>
-    </FLAGS>
-    <VISIBILITY>visible</VISIBILITY>
-    <CURRENCY>EUR</CURRENCY>
-    <PRICE>9.05</PRICE>
-    <STOCK>
-      <WAREHOUSES>
-        <WAREHOUSE>
-          <NAME>Predvolený sklad</NAME>
-          <VALUE>3</VALUE>
+          <VALUE>85</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -13544,7 +13419,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>111</VALUE>
+          <VALUE>107</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -13672,7 +13547,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1364</VALUE>
+          <VALUE>1344</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -14622,7 +14497,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1736</VALUE>
+          <VALUE>1686</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -15946,7 +15821,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>430</VALUE>
+          <VALUE>427</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -16076,7 +15951,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>219</VALUE>
+          <VALUE>137</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -16402,7 +16277,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>495</VALUE>
+          <VALUE>471</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -17495,7 +17370,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>117</VALUE>
+          <VALUE>114</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -17862,7 +17737,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1108</VALUE>
+          <VALUE>1095</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -18054,7 +17929,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1819</VALUE>
+          <VALUE>1816</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -18304,7 +18179,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>781</VALUE>
+          <VALUE>771</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -18432,7 +18307,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>37</VALUE>
+          <VALUE>12</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -18624,7 +18499,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>25</VALUE>
+          <VALUE>15</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -18816,7 +18691,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>611</VALUE>
+          <VALUE>601</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -18880,7 +18755,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>940</VALUE>
+          <VALUE>898</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -18944,7 +18819,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>199</VALUE>
+          <VALUE>189</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -19070,7 +18945,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>4248</VALUE>
+          <VALUE>4243</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -19133,7 +19008,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>875</VALUE>
+          <VALUE>855</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -19322,7 +19197,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>2838</VALUE>
+          <VALUE>2798</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -19386,7 +19261,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>17110</VALUE>
+          <VALUE>17000</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -19449,7 +19324,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>6208</VALUE>
+          <VALUE>6188</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -19512,7 +19387,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>7327</VALUE>
+          <VALUE>7247</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -19638,7 +19513,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>81249</VALUE>
+          <VALUE>81199</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -19700,7 +19575,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>55367</VALUE>
+          <VALUE>55237</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -19764,7 +19639,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>38344</VALUE>
+          <VALUE>38294</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -19828,7 +19703,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>27480</VALUE>
+          <VALUE>27220</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -19892,7 +19767,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>22974</VALUE>
+          <VALUE>22644</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -19956,7 +19831,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>17385</VALUE>
+          <VALUE>17345</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -20020,7 +19895,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>68821</VALUE>
+          <VALUE>68571</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -20084,7 +19959,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>24574</VALUE>
+          <VALUE>24554</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -20148,7 +20023,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>23307</VALUE>
+          <VALUE>23197</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -20212,7 +20087,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>17420</VALUE>
+          <VALUE>17400</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -20588,7 +20463,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>14149</VALUE>
+          <VALUE>14139</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -20770,7 +20645,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>4309</VALUE>
+          <VALUE>4237</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -21151,7 +21026,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1312</VALUE>
+          <VALUE>1300</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -21601,7 +21476,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1417</VALUE>
+          <VALUE>1377</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -21793,7 +21668,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>3270</VALUE>
+          <VALUE>3246</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -22881,7 +22756,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>2508</VALUE>
+          <VALUE>2496</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -24024,6 +23899,69 @@
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <NAME>HP Mop bavlnený fliprový 40 cm s dierami na uškách</NAME>
+    <SHORT_DESCRIPTION>Mop z bavlny, šírka 40 cm, uchytenie flipperový. Bavlna dobre naberie a udrží vodu, takže mop pokryje väčšiu plochu na jedno namočenie.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Mop bavlnený fliprový 40 cm s dierami na uškách je mop na mokré stieranie podláh so šírkou 40 cm. Bavlna dobre naberie a udrží vodu, takže mop pokryje väčšiu plochu na jedno namočenie.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Uchytenie na držiak&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Flipperový mop sa uchytí za ušká do klapiek držiaka, takže sa dá nasadiť aj zložiť bez dotyku rukami.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Údržba a životnosť&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Mop po použití vyperte (bez aviváže, tá znižuje savosť) a nechajte vyschnúť. Vďaka praniu vydrží podstatne dlhšie než jednorazové utierky.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vlastnosti:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Šírka 40 cm&lt;/li&gt;
+&lt;li&gt;Materiál: bavlny&lt;/li&gt;
+&lt;li&gt;Uchytenie: flipperový&lt;/li&gt;
+&lt;li&gt;Prateľný a opakovane použiteľný&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Šírka:&lt;/strong&gt; 40 cm&lt;/p&gt;</DESCRIPTION>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CODE>-PC49540280023133235</CODE>
+    <CATEGORIES>
+      <CATEGORY>Upratovacie pomôcky &gt; Mopy a príslušenstvo</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/1/16a343f1b27dd8-hf-20260618-185051-71e900de-fdbc-4d9e-8050-2f86febdd782.png</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY>
+        <NAME>Počet kusov v kartóne</NAME>
+        <VALUE>50</VALUE>
+      </TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <RELATED_PRODUCTS>
+      <CODE>-PC49540280023133281</CODE>
+      <CODE>-PC49540280023132175</CODE>
+      <CODE>-PC49540280023132093</CODE>
+      <CODE>-PC49540280023132103</CODE>
+    </RELATED_PRODUCTS>
+    <ALTERNATIVE_PRODUCTS>
+      <CODE>-PC49540280023131669</CODE>
+      <CODE>-PC49540280023131670</CODE>
+      <CODE>-PC49540280023131722</CODE>
+      <CODE>-PC49540280023131723</CODE>
+      <CODE>-PC49540280023131726</CODE>
+    </ALTERNATIVE_PRODUCTS>
+    <FLAGS>
+      <FLAG>
+        <CODE>new</CODE>
+        <ACTIVE>0</ACTIVE>
+      </FLAG>
+    </FLAGS>
+    <VISIBILITY>visible</VISIBILITY>
+    <CURRENCY>EUR</CURRENCY>
+    <PRICE>4.17</PRICE>
+    <STOCK>
+      <WAREHOUSES>
+        <WAREHOUSE>
+          <NAME>Predvolený sklad</NAME>
+          <VALUE>340</VALUE>
+        </WAREHOUSE>
+      </WAREHOUSES>
+    </STOCK>
+    <AVAILABILITY>Na sklade</AVAILABILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <NAME>HP Násada pevná 130 cm, 25 mm, červená</NAME>
     <SHORT_DESCRIPTION>Násada plastová, dĺžka 130 cm, priemer 25 mm, červená. Nasadzuje sa naň držiak mopu, zmeták alebo iné upratovacie náradie.</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Násada pevná 130 cm, 25 mm, červená je násada na upratovacie náradie s dĺžkou 130 cm. Plast je ľahký a odolný voči vlhkosti, takže násada znesie každodenné používanie.&lt;/p&gt;
@@ -24626,7 +24564,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1101</VALUE>
+          <VALUE>1089</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -24935,7 +24873,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1097</VALUE>
+          <VALUE>1077</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -25061,7 +24999,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>986</VALUE>
+          <VALUE>976</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -25125,7 +25063,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1274</VALUE>
+          <VALUE>1254</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -25635,7 +25573,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>967</VALUE>
+          <VALUE>957</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -26389,7 +26327,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>3081</VALUE>
+          <VALUE>2681</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -26575,7 +26513,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>6485</VALUE>
+          <VALUE>6335</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -26639,7 +26577,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>2084</VALUE>
+          <VALUE>1084</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -27072,7 +27010,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>2438</VALUE>
+          <VALUE>2418</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -27395,7 +27333,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>113028</VALUE>
+          <VALUE>112558</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -27894,7 +27832,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>158</VALUE>
+          <VALUE>128</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -27956,7 +27894,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>548</VALUE>
+          <VALUE>518</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -28763,7 +28701,7 @@
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>HP Pisoárové sitko Blue Ocean, 1 ks</NAME>
+    <NAME>HP  Pisoárové sitko Blue Ocean, 1 ks</NAME>
     <SHORT_DESCRIPTION>Pisoárové sitko Blue Ocean. Zachytáva nedopalky, papier a hrubé nečistoty, ktoré by upchali odtok, obmedzuje rozstrek a potláča zápach.</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Pisoárové sitko Blue Ocean, 1 ks je vonné sitko do pisoára. Kladie sa na dno pisoára, kde plní tri úlohy naraz — chráni odtok, obmedzuje rozstrek a prevonia priestor.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ochrana odtoku&lt;/strong&gt;&lt;/p&gt;
@@ -28820,14 +28758,14 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>9202</VALUE>
+          <VALUE>9152</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>HP Pisoárové sitko Orange, 1 ks</NAME>
+    <NAME>HP HP Pisoárové sitko Orange, 1 ks</NAME>
     <SHORT_DESCRIPTION>Pisoárové sitko Orange. Zachytáva nedopalky, papier a hrubé nečistoty, ktoré by upchali odtok, obmedzuje rozstrek a potláča zápach.</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Pisoárové sitko Orange, 1 ks je vonné sitko do pisoára. Kladie sa na dno pisoára, kde plní tri úlohy naraz — chráni odtok, obmedzuje rozstrek a prevonia priestor.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Ochrana odtoku&lt;/strong&gt;&lt;/p&gt;
@@ -28884,7 +28822,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>11592</VALUE>
+          <VALUE>11492</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -29012,7 +28950,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>6923</VALUE>
+          <VALUE>6823</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -29076,7 +29014,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>4286</VALUE>
+          <VALUE>4176</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -29951,7 +29889,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>370</VALUE>
+          <VALUE>364</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -30420,7 +30358,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>146</VALUE>
+          <VALUE>136</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -30576,7 +30514,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>284</VALUE>
+          <VALUE>278</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -30929,53 +30867,6 @@
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Labello balzam na pery Original 24h Moisture 4,8 g</NAME>
-    <SHORT_DESCRIPTION>LaBell o Original je balzám na rty, ktorý poskytuje hydratáciu a ochranu. Je ideálny pre každodenné použitie.</SHORT_DESCRIPTION>
-    <DESCRIPTION>Vyživujúce zloženie balzamu na pery Original 24h + Moisture od značky LaBell o s pantenolom a bambuckým maslom poskytuje perám intenzívnu hydratáciu a výživu do hĺbky...</DESCRIPTION>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CODE>-PC497402700110316</CODE>
-    <EAN>9005800362861</EAN>
-    <CATEGORIES>
-      <CATEGORY>Osobná hygiena a kozmetika &gt; Starostlivosť o telo</CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/j/j6a269f9bf0002-36920b5655c6d3-c6920b5655c15a.png</IMAGE>
-    </IMAGES>
-    <RELATED_PRODUCTS>
-      <CODE>-PC497402700125678</CODE>
-      <CODE>-PC497402700125670</CODE>
-      <CODE>-PC497402700125668</CODE>
-      <CODE>-PC497402700110315</CODE>
-      <CODE>-PC497402700125665</CODE>
-    </RELATED_PRODUCTS>
-    <ALTERNATIVE_PRODUCTS>
-      <CODE>-PC497402700123328</CODE>
-      <CODE>-PC497402700123259</CODE>
-      <CODE>-PC497402700121331</CODE>
-      <CODE>-PC497402700124828</CODE>
-      <CODE>-PC497402700124830</CODE>
-    </ALTERNATIVE_PRODUCTS>
-    <FLAGS>
-      <FLAG>
-        <CODE>new</CODE>
-        <ACTIVE>0</ACTIVE>
-      </FLAG>
-    </FLAGS>
-    <VISIBILITY>visible</VISIBILITY>
-    <CURRENCY>EUR</CURRENCY>
-    <PRICE>2.46</PRICE>
-    <STOCK>
-      <WAREHOUSES>
-        <WAREHOUSE>
-          <NAME>Predvolený sklad</NAME>
-          <VALUE>9</VALUE>
-        </WAREHOUSE>
-      </WAREHOUSES>
-    </STOCK>
-    <AVAILABILITY>Na sklade</AVAILABILITY>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Maryna hydratačný krém 75 ml</NAME>
     <ITEM_TYPE>product</ITEM_TYPE>
     <UNIT>ks</UNIT>
@@ -31211,7 +31102,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>20</VALUE>
+          <VALUE>14</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -31724,44 +31615,6 @@ Technológia DynamicFit™ zabezpečuje prirodzené prispôsobenie sa tvaru tela
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
           <VALUE>21</VALUE>
-        </WAREHOUSE>
-      </WAREHOUSES>
-    </STOCK>
-    <AVAILABILITY>Na sklade</AVAILABILITY>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Old Spice deo sprej Captain 150 ml</NAME>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CODE>-PC497402700110470</CODE>
-    <EAN>8006540786116,8001090962867</EAN>
-    <CATEGORIES>
-      <CATEGORY>Osobná hygiena a kozmetika &gt; Dezodoranty</CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/r/r6a58e51e061e7-46920b5b13ee5c-254210007133-0.jpeg</IMAGE>
-    </IMAGES>
-    <ALTERNATIVE_PRODUCTS>
-      <CODE>-PC497402700110365</CODE>
-      <CODE>-PC497402700123557</CODE>
-      <CODE>-PC497402700123556</CODE>
-      <CODE>-PC497402700123554</CODE>
-      <CODE>-PC497402700123547</CODE>
-    </ALTERNATIVE_PRODUCTS>
-    <FLAGS>
-      <FLAG>
-        <CODE>new</CODE>
-        <ACTIVE>0</ACTIVE>
-      </FLAG>
-    </FLAGS>
-    <VISIBILITY>visible</VISIBILITY>
-    <CURRENCY>EUR</CURRENCY>
-    <PRICE>3.23</PRICE>
-    <STOCK>
-      <WAREHOUSES>
-        <WAREHOUSE>
-          <NAME>Predvolený sklad</NAME>
-          <VALUE>3</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -32647,7 +32500,7 @@ Varianta - Levanduľa</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>22</VALUE>
+          <VALUE>12</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -32680,7 +32533,7 @@ Varianta - Levanduľa</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>20</VALUE>
+          <VALUE>10</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -33454,68 +33307,6 @@ Varianta - Levanduľa</DESCRIPTION>
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Blend-a-med 3D White zubná pasta, 2×75 ml</NAME>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CODE>-PC497402700120643</CODE>
-    <EAN>8700216950497</EAN>
-    <CATEGORIES>
-      <CATEGORY>Osobná hygiena a kozmetika &gt; Ústna hygiena</CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/e/e6a269faf0d512-v69e61c5815eb2-d69e61c5814af3.png</IMAGE>
-    </IMAGES>
-    <FLAGS>
-      <FLAG>
-        <CODE>new</CODE>
-        <ACTIVE>0</ACTIVE>
-      </FLAG>
-    </FLAGS>
-    <VISIBILITY>visible</VISIBILITY>
-    <CURRENCY>EUR</CURRENCY>
-    <PRICE>2.35</PRICE>
-    <STOCK>
-      <WAREHOUSES>
-        <WAREHOUSE>
-          <NAME>Predvolený sklad</NAME>
-          <VALUE>9</VALUE>
-        </WAREHOUSE>
-      </WAREHOUSES>
-    </STOCK>
-    <AVAILABILITY>Na sklade</AVAILABILITY>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Blend-a-med Complete Protect Expert zubná pasta, 2×75 ml</NAME>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CODE>-PC497402700120644</CODE>
-    <EAN>8001090717573</EAN>
-    <CATEGORIES>
-      <CATEGORY>Osobná hygiena a kozmetika &gt; Ústna hygiena</CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/7/76a269faf18d7a-j69e61c5948cd1-p2305256-blend-a-med-complete-7-protect-extra-fresh-zubni-pasta-1-1-444352.jpeg</IMAGE>
-    </IMAGES>
-    <FLAGS>
-      <FLAG>
-        <CODE>new</CODE>
-        <ACTIVE>0</ACTIVE>
-      </FLAG>
-    </FLAGS>
-    <VISIBILITY>visible</VISIBILITY>
-    <CURRENCY>EUR</CURRENCY>
-    <PRICE>2.35</PRICE>
-    <STOCK>
-      <WAREHOUSES>
-        <WAREHOUSE>
-          <NAME>Predvolený sklad</NAME>
-          <VALUE>9</VALUE>
-        </WAREHOUSE>
-      </WAREHOUSES>
-    </STOCK>
-    <AVAILABILITY>Na sklade</AVAILABILITY>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Blend-a-med Original Anti-Cavity zubná pasta, 75 ml</NAME>
     <ITEM_TYPE>product</ITEM_TYPE>
     <UNIT>ks</UNIT>
@@ -33540,7 +33331,7 @@ Varianta - Levanduľa</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>17</VALUE>
+          <VALUE>11</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -33571,7 +33362,7 @@ Varianta - Levanduľa</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>19</VALUE>
+          <VALUE>13</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -35295,54 +35086,6 @@ Varianta - Prsné</DESCRIPTION>
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Colgate Bieliaca zubná pasta Whitening 75 ml</NAME>
-    <SHORT_DESCRIPTION>Zubná pasta Colgate zubná pasta Whitening pomáha bieliť zuby a odstraňovať škvrny. Je určená na každodenné použitie pre zdravý a krásny úsmev.</SHORT_DESCRIPTION>
-    <DESCRIPTION>Zubná pasta Colgate Whitening obnovuje prirodzenú belosť zubov. Vyvinutá na základe dlhoročných vedeckých skúseností značky Colgate, je ideálna na každodenné použitie.</DESCRIPTION>
-    <MANUFACTURER>Colgate</MANUFACTURER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CODE>-PC497402700121918</CODE>
-    <EAN>6920354836091</EAN>
-    <CATEGORIES>
-      <CATEGORY>Osobná hygiena a kozmetika &gt; Ostatné hygiena a zdravie</CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/m/m6a269fc3ad912-y6920b422233f7-2542300012065-0.jpeg</IMAGE>
-    </IMAGES>
-    <RELATED_PRODUCTS>
-      <CODE>-PC497402700121881</CODE>
-      <CODE>-PC497402700121887</CODE>
-      <CODE>-PC497402700121892</CODE>
-      <CODE>-PC497402700121893</CODE>
-      <CODE>-PC497402700121895</CODE>
-    </RELATED_PRODUCTS>
-    <ALTERNATIVE_PRODUCTS>
-      <CODE>-PC497402700121895</CODE>
-      <CODE>-PC497402700121909</CODE>
-      <CODE>-PC497402700121914</CODE>
-      <CODE>-PC497402700122023</CODE>
-      <CODE>-PC497402700122025</CODE>
-    </ALTERNATIVE_PRODUCTS>
-    <FLAGS>
-      <FLAG>
-        <CODE>new</CODE>
-        <ACTIVE>0</ACTIVE>
-      </FLAG>
-    </FLAGS>
-    <VISIBILITY>visible</VISIBILITY>
-    <CURRENCY>EUR</CURRENCY>
-    <PRICE>1.05</PRICE>
-    <STOCK>
-      <WAREHOUSES>
-        <WAREHOUSE>
-          <NAME>Predvolený sklad</NAME>
-          <VALUE>18</VALUE>
-        </WAREHOUSE>
-      </WAREHOUSES>
-    </STOCK>
-    <AVAILABILITY>Na sklade</AVAILABILITY>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Drátenka Colorka plast 3ks Elitex</NAME>
     <ITEM_TYPE>product</ITEM_TYPE>
     <UNIT>ks</UNIT>
@@ -36509,7 +36252,7 @@ Ideálny na každodenné sprchovanie, vhodný pre všetky typy pokožky, najmä 
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>43</VALUE>
+          <VALUE>42</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -36747,7 +36490,7 @@ Ideálny na každodenné sprchovanie, vhodný pre všetky typy pokožky, najmä 
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>33</VALUE>
+          <VALUE>27</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -37035,7 +36778,7 @@ Mydlá</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>900</VALUE>
+          <VALUE>874</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -37108,40 +36851,6 @@ Mydlá</DESCRIPTION>
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Duck tekutý WC čistič biologicky odbúrateľný Ocean Splash 750 ml</NAME>
-    <SHORT_DESCRIPTION>Čistič toaliet Duck Biodeg Oceán je účinný a šetrný k životnému prostrediu. Jeho formula zabezpečuje dokonalú čistotu a sviežosť.</SHORT_DESCRIPTION>
-    <DESCRIPTION>Biologicky odbúrateľnýgél Duck® čistí WC misu vďaka špeciálnemu tvaru hrdla. Kombinuje hygienu s ekologickým zložením, odstraňuje vodný kameň a odolné škvrny. Fľaša je z 35 % recyklovaná a plne recyklovateľná. Pomáhate znižovať plastový odpad.</DESCRIPTION>
-    <MANUFACTURER>Duck</MANUFACTURER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CODE>-PC497402700122833</CODE>
-    <EAN>5000204242584,5000204242577</EAN>
-    <CATEGORIES>
-      <CATEGORY>Čistiace prostriedky &gt; WC, kúpeľňa a sanita</CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/t/t6a269fd6ebc71-26920b46ad5314-254220006875-0.jpeg</IMAGE>
-    </IMAGES>
-    <FLAGS>
-      <FLAG>
-        <CODE>new</CODE>
-        <ACTIVE>0</ACTIVE>
-      </FLAG>
-    </FLAGS>
-    <VISIBILITY>visible</VISIBILITY>
-    <CURRENCY>EUR</CURRENCY>
-    <PRICE>2.62</PRICE>
-    <STOCK>
-      <WAREHOUSES>
-        <WAREHOUSE>
-          <NAME>Predvolený sklad</NAME>
-          <VALUE>21</VALUE>
-        </WAREHOUSE>
-      </WAREHOUSES>
-    </STOCK>
-    <AVAILABILITY>Na sklade</AVAILABILITY>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Duck Fresh tekutý WC čistič Mango Verse 750 ml</NAME>
     <SHORT_DESCRIPTION>Prostriedok na upratovanie s vôňou manga. Efektívne čistí a osviežuje povrchy.</SHORT_DESCRIPTION>
     <DESCRIPTION>Duck tekutý čistič Mango-Verse 750 ml</DESCRIPTION>
@@ -37169,50 +36878,7 @@ Mydlá</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>13</VALUE>
-        </WAREHOUSE>
-      </WAREHOUSES>
-    </STOCK>
-    <AVAILABILITY>Na sklade</AVAILABILITY>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Duck 100% Odstraňovač vodného kameňa 750 ml</NAME>
-    <SHORT_DESCRIPTION>Odstráni vodný kameň a nečistoty. Ideálny na čistenie kúpeľní a kuchýň.</SHORT_DESCRIPTION>
-    <DESCRIPTION>Odrážky Tekutý dezinfekčný WC čistič Likviduje 99,9% baktérií nad aj pod vodnou hladinou Veľmi silné účinky
-Efektívne odstraňuje vodný kameň
-Vďaka zakrivenej fľaši pôsobí aj v ťažko dostupných miestach
-Popis Popis
-Duck Power odstraňovač vodného kameňa spoľahlivo odstráni vodný kameň z WC misy pri pravidelnom používaní. Je päťkrát účinnejší proti vodnému kameňu v porovnaní s podobnými produktmi. Silné zloženie, ktoré odstráni 100% vodného kameňa z vašej toalety. Jedinečne tvarovaný krk dosiahne pod okraj misy, kde sa vodný kameň najviac usadzuje a zabíja baktérie, ktoré sa tam množia. Zabíja 99,9% baktérií nad aj pod vodnou hladinou. Čistí a osviežuje. Dosiahne lepšie pod okraj misy - lepšie čistí. S výraznou parfumáciou. Použitie
-1. Stlačte obe strany uzáveru a odskrutkujte. 2. Nakloňte fľašu, aby sa naplnilo hrdlo. 3. Rovnomerne nastriekajte prípravok pod obrubu celej WC misy a nechajte pôsobiť 15 minút. 4. Vyčistite misu kefou nad aj pod hladinou vody a spláchnite. Pre odstránenie väčšieho znečistenia znovu aplikujte a nechajte pôsobiť cez noc. 5. Fľašu dôkladne uzavrite. Používajte aspoň 3x týždenne, aby bola vaša toaleta čistá.Skladovanie a použitie Spôsob skladovania Typ Trvanlivé Podrobné údaje CLP Regulationžíravosť - Nebezpečenstvo
-životné prostredie - NebezpečenstvoBezpečnostné varovanie Duck® 100% odstraňovač vodného kameňa - tekutý čistič WC misy. Nebezpečenstvo Obsahuje: kyselinu chlorovodíkovú, 2,2´-(oktadec-9-enylimino) bisepthanol, alkoholy, C13-15-rozvetvené a lineárne, etoxylované EO=8. Spôsobuje ťažké poleptanie kože a poškodenie očí. Vysoko toxický pre vodné organizmy s dlhodobými účinkami. Môže byť korozívny pre kovy. Ak je potrebná lekárska pomoc, majte po ruke obal alebo štítok výrobku. Uchovávajte mimo dosahu detí. Nevdychujte dym. Okamžite volajte TOXIKOLOGICKÉ INFORMAČNÉ STREDISKO lekára. PRI VDÝCHNUTÍ: Preneste osobu na čerstvý vzduch a ponechajte ju v polohe uľahčujúcej dýchanie. PRI STYKU S KOŽOU (alebo s vlasmi): Všetky kontaminované časti odevu okamžite vyzlečte. Opláchnite kožu vodou osprchujte. PRI ZASIAHNUTÍ OČÍ: Niekoľko minút opatrne vyplachujte vodou. Vyberte kontaktné šošovky, ak sú nasadené a ak je možné ich ľahko vybrať. Pokračujte vo vyplachovaní. PRI POŽITÍ: Vypláchnite ústa. NEVYVOLÁVAJTE zvracanie. Skladujte uzamknuté. Používajte ochranné rukavice ochranné okuliare. Po manipulácii dôkladne umyte ruky. Používajte iba na WC misy. Zamedzte dlhodobému styku s kožou. Nemiešajte s bieliacimi činidlami ani inými domácimi čistiacimi prípravkami.Jazyk produktuHlavný jazyk návodu - čeština
-Inštalačný jazyk - češtinaJazyky na baleníČeštinaPoľštinaRozklad popisuFunkčné meno - Odstraňovač
-Varianta - 100% vodného kameňaKomponenty Zloženie&amp;lt; 5% neiónové povrchovo aktívne látky
-Parfémy</DESCRIPTION>
-    <MANUFACTURER>Duck</MANUFACTURER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CODE>-PC497402700122839</CODE>
-    <EAN>5000204545784,5000204545791</EAN>
-    <CATEGORIES>
-      <CATEGORY>Čistiace prostriedky &gt; Odmasťovače a odstraňovače vodného kameňa</CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/o/o6a269fd705be4-s6920b46b3ee05-ahr0chm6ly9wawx1bgthlnmzlwnlbnryywwudnnob3n0aw5nlmnsb3vkl3bpbhvsa2ety3ovzmlszxmvaw1hz2vzlziwmjqtmdkvbwrfyjvizda5ytg4zjzhmwy0yzgznmexy2vmzgnkywy1mdguanbn.jpeg</IMAGE>
-    </IMAGES>
-    <FLAGS>
-      <FLAG>
-        <CODE>new</CODE>
-        <ACTIVE>0</ACTIVE>
-      </FLAG>
-    </FLAGS>
-    <VISIBILITY>visible</VISIBILITY>
-    <CURRENCY>EUR</CURRENCY>
-    <PRICE>2.64</PRICE>
-    <STOCK>
-      <WAREHOUSES>
-        <WAREHOUSE>
-          <NAME>Predvolený sklad</NAME>
-          <VALUE>10</VALUE>
+          <VALUE>8</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -38345,54 +38011,6 @@ Kozmetické farbivo</DESCRIPTION>
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Garnier deo FM sprej Clinical 150ml</NAME>
-    <SHORT_DESCRIPTION>Pánsky antiperspirant sprej Garnier Men Mineral Action Control+ 150 ml poskytuje spoľahlivú ochranu pred potením a nežiaducim zápachom až 96 h, nezanecháva stopy na oblečení a je vhodný aj pre citlivú pokožku.</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;&lt;strong data-start="1250" data-end="1317"&gt;Garnier Men Mineral Action Control+ antiperspirant sprej 150 ml&lt;/strong&gt; je navrhnutý pre mužov, ktorí potrebujú dlhodobú ochranu proti poteniu a zápachu v náročných situáciách. Jeho formula obsahuje ultra absorbujúci vulkanický minerál &lt;em data-start="1482" data-end="1496"&gt;(mineralite)&lt;/em&gt; a extrakt zo zeleného čaju, ktorý neutralizuje pach a zanecháva sviežu, mužskú vôňu. Tento antiperspirant ponúka &lt;strong data-start="1610" data-end="1653"&gt;až 96 hodín klinicky testovanej ochrany&lt;/strong&gt;, nezanecháva biele či žlté stopy na oblečení a je vhodný aj pre osoby s citlivejšou pokožkou. Ide o ideálny sprej pre každodenné použitie počas práce, športu alebo dlhých dní mimo domova.&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Garnier</MANUFACTURER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CODE>-PC497402700123956</CODE>
-    <EAN>3600542216654</EAN>
-    <CATEGORIES>
-      <CATEGORY>Osobná hygiena a kozmetika &gt; Dezodoranty</CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/0/06a269ff29bf22-d694874e46cc8f-garnier-men-action-control-96h-antitranspirant-spray-150ml.jpeg</IMAGE>
-    </IMAGES>
-    <RELATED_PRODUCTS>
-      <CODE>-PC497402700123959</CODE>
-      <CODE>-PC497402700123955</CODE>
-      <CODE>-PC497402700123957</CODE>
-      <CODE>-PC497402700124001</CODE>
-      <CODE>-PC497402700124005</CODE>
-    </RELATED_PRODUCTS>
-    <ALTERNATIVE_PRODUCTS>
-      <CODE>-PC497402700123959</CODE>
-      <CODE>-PC497402700122653</CODE>
-      <CODE>-PC497402700122654</CODE>
-      <CODE>-PC497402700123957</CODE>
-      <CODE>-PC497402700110363</CODE>
-    </ALTERNATIVE_PRODUCTS>
-    <FLAGS>
-      <FLAG>
-        <CODE>new</CODE>
-        <ACTIVE>0</ACTIVE>
-      </FLAG>
-    </FLAGS>
-    <VISIBILITY>visible</VISIBILITY>
-    <CURRENCY>EUR</CURRENCY>
-    <PRICE>3.78</PRICE>
-    <STOCK>
-      <WAREHOUSES>
-        <WAREHOUSE>
-          <NAME>Predvolený sklad</NAME>
-          <VALUE>1</VALUE>
-        </WAREHOUSE>
-      </WAREHOUSES>
-    </STOCK>
-    <AVAILABILITY>Na sklade</AVAILABILITY>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Garnier Men antiperspirant Mineral Extreme Sport Stress 150 ml</NAME>
     <SHORT_DESCRIPTION>Dezodorant v spreji s extrémnou ochranou. Poskytuje dlhotrvajúcu sviežosť a komfort.</SHORT_DESCRIPTION>
     <DESCRIPTION>Sprejový antiperspirant pre mužov, ktorý zabezpečuje suchosť v podpazuší až na 72 hodín a zabraňuje vzniku mokrých škvŕn na oblečení. Obsahuje Mineralite, prírodnú látku s ultra-absorpčnými schopnosťami, ktorá rýchlo zasychá a poskytuje pocit sviežosti aj v náročných situáciách.</DESCRIPTION>
@@ -38994,35 +38612,6 @@ Francúzsko</DESCRIPTION>
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Glade Reed Diffuser Vanilla Cream Cookie – vonný difuzér</NAME>
-    <MANUFACTURER>Glade</MANUFACTURER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CODE>-PC497402700124288</CODE>
-    <EAN>5000204412147</EAN>
-    <CATEGORIES>
-      <CATEGORY>Čistiace prostriedky &gt; Osviežovače vzduchu</CATEGORY>
-    </CATEGORIES>
-    <FLAGS>
-      <FLAG>
-        <CODE>new</CODE>
-        <ACTIVE>0</ACTIVE>
-      </FLAG>
-    </FLAGS>
-    <VISIBILITY>visible</VISIBILITY>
-    <CURRENCY>EUR</CURRENCY>
-    <PRICE>3.44</PRICE>
-    <STOCK>
-      <WAREHOUSES>
-        <WAREHOUSE>
-          <NAME>Predvolený sklad</NAME>
-          <VALUE>9</VALUE>
-        </WAREHOUSE>
-      </WAREHOUSES>
-    </STOCK>
-    <AVAILABILITY>Na sklade</AVAILABILITY>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Glade Sense &amp; Spray náhradná náplň Ocean Adventure 18 ml</NAME>
     <MANUFACTURER>Glade</MANUFACTURER>
     <ITEM_TYPE>product</ITEM_TYPE>
@@ -39103,7 +38692,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>39</VALUE>
+          <VALUE>9</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -39171,7 +38760,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>32</VALUE>
+          <VALUE>35</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -40342,33 +39931,6 @@ Francúzsko</DESCRIPTION>
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Igélitová PE taška motív vianoce</NAME>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CODE>-PC497402700124879</CODE>
-    <CATEGORIES>
-      <CATEGORY>Obalový materiál a vrecia &gt; Vrecia a sáčky</CATEGORY>
-    </CATEGORIES>
-    <FLAGS>
-      <FLAG>
-        <CODE>new</CODE>
-        <ACTIVE>0</ACTIVE>
-      </FLAG>
-    </FLAGS>
-    <VISIBILITY>visible</VISIBILITY>
-    <CURRENCY>EUR</CURRENCY>
-    <PRICE>0.26</PRICE>
-    <STOCK>
-      <WAREHOUSES>
-        <WAREHOUSE>
-          <NAME>Predvolený sklad</NAME>
-          <VALUE>1</VALUE>
-        </WAREHOUSE>
-      </WAREHOUSES>
-    </STOCK>
-    <AVAILABILITY>Na sklade</AVAILABILITY>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Jordan detská zubná kefka 0–2 roky Extra Soft</NAME>
     <SHORT_DESCRIPTION>Zubná kefka JORDAN ZK STEP BY STEP je určená pre deti vo veku 0-2 rokov. Má jemné štetiny a ergonomický tvar pre pohodlné čistenie zúbkov.</SHORT_DESCRIPTION>
     <DESCRIPTION>Starostlivosť od prvého zúbka. Pomáha pri zavádzaní zdravej ústnej hygieny pre dojčatá a batoľatá. Obsahuje extra mäkké vlákna, mäkký gumový krúžok na hryzenie a rukoväť vhodnú pre všetky veľkosti rúk.</DESCRIPTION>
@@ -40549,44 +40111,6 @@ Francúzsko</DESCRIPTION>
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Bel Nature odličovacie tampóny bio bavlna 70 ks</NAME>
-    <SHORT_DESCRIPTION>Odličovacie tampóny, jemné zo 100% bavlny.</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Tampóny pomáhajú odličovať make-up a čistiť pleť. Majú hladký povrch, ktorý je šetrný k pleti. Nedráždia ani citlivú pleť, sú vhodné pre citlivú pleť. &lt;/p&gt;</DESCRIPTION>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CODE>-PC497402700125530</CODE>
-    <EAN>4046871002992</EAN>
-    <CATEGORIES>
-      <CATEGORY>Osobná hygiena a kozmetika &gt; Dámska hygiena</CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/r/r6a26a00cb2b43-f693b20b42b420-nature-200326-jpg.webp</IMAGE>
-    </IMAGES>
-    <RELATED_PRODUCTS>
-      <CODE>-PC497402700125524</CODE>
-      <CODE>-PC497402700125526</CODE>
-      <CODE>-PC497402700125534</CODE>
-    </RELATED_PRODUCTS>
-    <FLAGS>
-      <FLAG>
-        <CODE>new</CODE>
-        <ACTIVE>0</ACTIVE>
-      </FLAG>
-    </FLAGS>
-    <VISIBILITY>visible</VISIBILITY>
-    <CURRENCY>EUR</CURRENCY>
-    <PRICE>2.07</PRICE>
-    <STOCK>
-      <WAREHOUSES>
-        <WAREHOUSE>
-          <NAME>Predvolený sklad</NAME>
-          <VALUE>4</VALUE>
-        </WAREHOUSE>
-      </WAREHOUSES>
-    </STOCK>
-    <AVAILABILITY>Na sklade</AVAILABILITY>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Kuschelweich aviváž Sanft &amp; Mild – jemná a šetrná 38 PD 1 l</NAME>
     <SHORT_DESCRIPTION>Kuschelweich Biely je aviváž, ktorá zanecháva bielizeň jemnú a voňavú. Je určená na použitie v práčke.</SHORT_DESCRIPTION>
     <DESCRIPTION>Každá fľaša Aviváže Kuschelweich Sanft Mild prináša jemnosť a prirodzenú sviežosť! Vaša bielizeň bude hebká ako dieťa v mäkkej deke.</DESCRIPTION>
@@ -40674,7 +40198,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>174</VALUE>
+          <VALUE>168</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -41114,7 +40638,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>145</VALUE>
+          <VALUE>135</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -41275,7 +40799,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>243</VALUE>
+          <VALUE>233</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -41667,7 +41191,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>3310</VALUE>
+          <VALUE>3210</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -43412,7 +42936,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>25</VALUE>
+          <VALUE>22</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -43764,7 +43288,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>4</VALUE>
+          <VALUE>2</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -43828,7 +43352,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>101</VALUE>
+          <VALUE>95</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -44709,7 +44233,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>7</VALUE>
+          <VALUE>4</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -45050,7 +44574,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>44</VALUE>
+          <VALUE>24</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -45368,37 +44892,6 @@ Francúzsko</DESCRIPTION>
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Nubian sprchový gél po opaľovaní 100 ml</NAME>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CODE>-PC497402700127598</CODE>
-    <EAN>8586000089426</EAN>
-    <CATEGORIES>
-      <CATEGORY>Osobná hygiena a kozmetika &gt; Starostlivosť o telo</CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/7/76a58e53931fcb-h69c1045a9d848-152919-1-nubian-sprchovy-gel-100ml.webp</IMAGE>
-    </IMAGES>
-    <FLAGS>
-      <FLAG>
-        <CODE>new</CODE>
-        <ACTIVE>0</ACTIVE>
-      </FLAG>
-    </FLAGS>
-    <VISIBILITY>visible</VISIBILITY>
-    <CURRENCY>EUR</CURRENCY>
-    <PRICE>0.02</PRICE>
-    <STOCK>
-      <WAREHOUSES>
-        <WAREHOUSE>
-          <NAME>Predvolený sklad</NAME>
-          <VALUE>26</VALUE>
-        </WAREHOUSE>
-      </WAREHOUSES>
-    </STOCK>
-    <AVAILABILITY>Na sklade</AVAILABILITY>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Oral-B Pro-Expert zubná pasta Deep Clean 75 ml</NAME>
     <ITEM_TYPE>product</ITEM_TYPE>
     <UNIT>ks</UNIT>
@@ -45579,7 +45072,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>72</VALUE>
+          <VALUE>66</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -45618,38 +45111,6 @@ Francúzsko</DESCRIPTION>
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Palmolive sprchový gél For Men RED Energising 250 ml</NAME>
-    <MANUFACTURER>Palmolive</MANUFACTURER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CODE>-PC497402700127853</CODE>
-    <EAN>8714789487656</EAN>
-    <CATEGORIES>
-      <CATEGORY>Osobná hygiena a kozmetika &gt; Starostlivosť o telo</CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/k/k6a58e53a331f4-l6920b5ce81435-2542100010202-0.jpeg</IMAGE>
-    </IMAGES>
-    <FLAGS>
-      <FLAG>
-        <CODE>new</CODE>
-        <ACTIVE>0</ACTIVE>
-      </FLAG>
-    </FLAGS>
-    <VISIBILITY>visible</VISIBILITY>
-    <CURRENCY>EUR</CURRENCY>
-    <PRICE>1.55</PRICE>
-    <STOCK>
-      <WAREHOUSES>
-        <WAREHOUSE>
-          <NAME>Predvolený sklad</NAME>
-          <VALUE>12</VALUE>
-        </WAREHOUSE>
-      </WAREHOUSES>
-    </STOCK>
-    <AVAILABILITY>Na sklade</AVAILABILITY>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Palmolive Men Refreshing 3v1 sprchový gél 250 ml</NAME>
     <MANUFACTURER>Palmolive</MANUFACTURER>
     <ITEM_TYPE>product</ITEM_TYPE>
@@ -45675,7 +45136,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>62</VALUE>
+          <VALUE>56</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -45707,7 +45168,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>36</VALUE>
+          <VALUE>30</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -45739,7 +45200,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>16</VALUE>
+          <VALUE>10</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -45955,7 +45416,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>8</VALUE>
+          <VALUE>5</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -48353,7 +47814,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>36</VALUE>
+          <VALUE>30</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -49272,7 +48733,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>9</VALUE>
+          <VALUE>7</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -49427,7 +48888,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>51</VALUE>
+          <VALUE>48</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -49641,38 +49102,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>21</VALUE>
-        </WAREHOUSE>
-      </WAREHOUSES>
-    </STOCK>
-    <AVAILABILITY>Na sklade</AVAILABILITY>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Tesori d'Oriente krém na ruky Hammam 75 ml</NAME>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CODE>-PC497402700130238</CODE>
-    <EAN>8008970062273</EAN>
-    <CATEGORIES>
-      <CATEGORY>Osobná hygiena a kozmetika &gt; Starostlivosť o telo</CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/f/f6a58e547617bf-86920b65570df4-254250005544-0.jpeg</IMAGE>
-    </IMAGES>
-    <FLAGS>
-      <FLAG>
-        <CODE>new</CODE>
-        <ACTIVE>0</ACTIVE>
-      </FLAG>
-    </FLAGS>
-    <VISIBILITY>visible</VISIBILITY>
-    <CURRENCY>EUR</CURRENCY>
-    <PRICE>2.07</PRICE>
-    <STOCK>
-      <WAREHOUSES>
-        <WAREHOUSE>
-          <NAME>Predvolený sklad</NAME>
-          <VALUE>5</VALUE>
+          <VALUE>15</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -49796,7 +49226,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>72</VALUE>
+          <VALUE>60</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -49827,7 +49257,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>515</VALUE>
+          <VALUE>503</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -49951,7 +49381,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>24</VALUE>
+          <VALUE>21</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -50168,7 +49598,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>4</VALUE>
+          <VALUE>2</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -51905,7 +51335,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>62</VALUE>
+          <VALUE>56</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -52060,7 +51490,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>103</VALUE>
+          <VALUE>102</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -52994,38 +52424,6 @@ Francúzsko</DESCRIPTION>
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>Gillette Mach3 darčeková sada – strojček + 4 náhradné hlavy + gél 200 ml</NAME>
-    <MANUFACTURER>Gillette</MANUFACTURER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CODE>-PC497402700132438</CODE>
-    <EAN>8006530032575</EAN>
-    <CATEGORIES>
-      <CATEGORY>Osobná hygiena a kozmetika &gt; Pánska kozmetika a holenie</CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/2/26a58e55665cb3-669243f72bfa10-597563527.webp</IMAGE>
-    </IMAGES>
-    <FLAGS>
-      <FLAG>
-        <CODE>new</CODE>
-        <ACTIVE>0</ACTIVE>
-      </FLAG>
-    </FLAGS>
-    <VISIBILITY>visible</VISIBILITY>
-    <CURRENCY>EUR</CURRENCY>
-    <PRICE>10.84</PRICE>
-    <STOCK>
-      <WAREHOUSES>
-        <WAREHOUSE>
-          <NAME>Predvolený sklad</NAME>
-          <VALUE>4</VALUE>
-        </WAREHOUSE>
-      </WAREHOUSES>
-    </STOCK>
-    <AVAILABILITY>Na sklade</AVAILABILITY>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>Lenor aviváž Sensitive Cotton Fresh 2x1,239 l 2x59 PD</NAME>
     <MANUFACTURER>Lenor</MANUFACTURER>
     <ITEM_TYPE>product</ITEM_TYPE>
@@ -53079,7 +52477,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>23</VALUE>
+          <VALUE>20</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -53200,35 +52598,6 @@ Francúzsko</DESCRIPTION>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
           <VALUE>17</VALUE>
-        </WAREHOUSE>
-      </WAREHOUSES>
-    </STOCK>
-    <AVAILABILITY>Na sklade</AVAILABILITY>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Savo 48 PD gel Jarná sviežosť</NAME>
-    <MANUFACTURER>Savo</MANUFACTURER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CODE>-PC497402700132469</CODE>
-    <EAN>8720181339424</EAN>
-    <CATEGORIES>
-      <CATEGORY>Čistiace prostriedky &gt; Dezinfekcia a bielidlá</CATEGORY>
-    </CATEGORIES>
-    <FLAGS>
-      <FLAG>
-        <CODE>new</CODE>
-        <ACTIVE>0</ACTIVE>
-      </FLAG>
-    </FLAGS>
-    <VISIBILITY>visible</VISIBILITY>
-    <CURRENCY>EUR</CURRENCY>
-    <PRICE>4.38</PRICE>
-    <STOCK>
-      <WAREHOUSES>
-        <WAREHOUSE>
-          <NAME>Predvolený sklad</NAME>
-          <VALUE>55</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -54885,35 +54254,6 @@ Francúzsko</DESCRIPTION>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
           <VALUE>88</VALUE>
-        </WAREHOUSE>
-      </WAREHOUSES>
-    </STOCK>
-    <AVAILABILITY>Na sklade</AVAILABILITY>
-  </SHOPITEM>
-  <SHOPITEM>
-    <NAME>Nivea Men sprchový gél Hydrocare 500 ml</NAME>
-    <MANUFACTURER>Nivea</MANUFACTURER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CODE>-PC497402700133480</CODE>
-    <EAN>5900017106342</EAN>
-    <CATEGORIES>
-      <CATEGORY>Osobná hygiena a kozmetika &gt; Starostlivosť o telo</CATEGORY>
-    </CATEGORIES>
-    <FLAGS>
-      <FLAG>
-        <CODE>new</CODE>
-        <ACTIVE>0</ACTIVE>
-      </FLAG>
-    </FLAGS>
-    <VISIBILITY>visible</VISIBILITY>
-    <CURRENCY>EUR</CURRENCY>
-    <PRICE>3.18</PRICE>
-    <STOCK>
-      <WAREHOUSES>
-        <WAREHOUSE>
-          <NAME>Predvolený sklad</NAME>
-          <VALUE>7</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -56705,7 +56045,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>7665</VALUE>
+          <VALUE>7655</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -58541,7 +57881,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>452</VALUE>
+          <VALUE>402</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -59720,7 +59060,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>65</VALUE>
+          <VALUE>61</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -59910,7 +59250,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>856</VALUE>
+          <VALUE>831</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -59973,7 +59313,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>687</VALUE>
+          <VALUE>577</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -60037,7 +59377,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>519</VALUE>
+          <VALUE>509</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -60292,7 +59632,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>295</VALUE>
+          <VALUE>260</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -60659,7 +59999,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>360</VALUE>
+          <VALUE>330</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -60724,7 +60064,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>254</VALUE>
+          <VALUE>244</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -61106,7 +60446,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>369</VALUE>
+          <VALUE>364</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -61323,7 +60663,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>42</VALUE>
+          <VALUE>22</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -61355,7 +60695,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>860</VALUE>
+          <VALUE>854</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -61484,7 +60824,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>123</VALUE>
+          <VALUE>108</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -61523,7 +60863,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>184</VALUE>
+          <VALUE>176</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -61640,7 +60980,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>427</VALUE>
+          <VALUE>415</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -62071,7 +61411,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>252</VALUE>
+          <VALUE>244</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -62110,7 +61450,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>182</VALUE>
+          <VALUE>170</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -62142,7 +61482,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>52</VALUE>
+          <VALUE>32</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -62328,7 +61668,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1981</VALUE>
+          <VALUE>1871</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -62392,7 +61732,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1094</VALUE>
+          <VALUE>1042</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -62520,7 +61860,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>4762</VALUE>
+          <VALUE>4760</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -62584,7 +61924,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>4564</VALUE>
+          <VALUE>4544</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -62648,7 +61988,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>3690</VALUE>
+          <VALUE>3668</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -62712,7 +62052,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>4494</VALUE>
+          <VALUE>4452</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -62840,7 +62180,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>3436</VALUE>
+          <VALUE>3426</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -62904,7 +62244,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1732</VALUE>
+          <VALUE>1722</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -63400,7 +62740,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>22</VALUE>
+          <VALUE>2</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -64129,7 +63469,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>384</VALUE>
+          <VALUE>378</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -64251,7 +63591,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>282</VALUE>
+          <VALUE>272</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -64317,7 +63657,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>171</VALUE>
+          <VALUE>156</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -64687,7 +64027,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>13374</VALUE>
+          <VALUE>13359</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -64750,7 +64090,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>925</VALUE>
+          <VALUE>915</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -64876,7 +64216,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>11243</VALUE>
+          <VALUE>11203</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -65051,7 +64391,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>141</VALUE>
+          <VALUE>138</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -65328,7 +64668,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>244</VALUE>
+          <VALUE>221</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -65497,7 +64837,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>200</VALUE>
+          <VALUE>180</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -65545,7 +64885,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>306</VALUE>
+          <VALUE>286</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -65681,7 +65021,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>342</VALUE>
+          <VALUE>336</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -65996,7 +65336,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>96</VALUE>
+          <VALUE>90</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -66795,7 +66135,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>29018</VALUE>
+          <VALUE>28988</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -66842,7 +66182,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>15795</VALUE>
+          <VALUE>15765</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -67025,7 +66365,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>258</VALUE>
+          <VALUE>243</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -67210,7 +66550,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>779</VALUE>
+          <VALUE>723</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -67310,7 +66650,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>103</VALUE>
+          <VALUE>102</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -67731,7 +67071,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>44</VALUE>
+          <VALUE>39</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -67907,7 +67247,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>264</VALUE>
+          <VALUE>156</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -68141,7 +67481,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>126</VALUE>
+          <VALUE>123</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -68180,7 +67520,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>27</VALUE>
+          <VALUE>21</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -68219,7 +67559,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>156</VALUE>
+          <VALUE>142</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -68252,7 +67592,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>93</VALUE>
+          <VALUE>78</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -68291,7 +67631,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>52</VALUE>
+          <VALUE>40</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -68447,7 +67787,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>50</VALUE>
+          <VALUE>44</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -68525,7 +67865,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>30</VALUE>
+          <VALUE>18</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -68603,7 +67943,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>243</VALUE>
+          <VALUE>240</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -68753,7 +68093,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>51</VALUE>
+          <VALUE>48</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -68786,7 +68126,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>141</VALUE>
+          <VALUE>120</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -68819,7 +68159,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>50</VALUE>
+          <VALUE>39</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -68852,7 +68192,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>53</VALUE>
+          <VALUE>42</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -68885,7 +68225,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>336</VALUE>
+          <VALUE>333</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -68997,7 +68337,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>6462</VALUE>
+          <VALUE>6246</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -69117,7 +68457,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>3904</VALUE>
+          <VALUE>3584</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -69542,7 +68882,47 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>374</VALUE>
+          <VALUE>371</VALUE>
+        </WAREHOUSE>
+      </WAREHOUSES>
+    </STOCK>
+    <AVAILABILITY>Na sklade</AVAILABILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>HP Pronto aerosól čistiaci prostriedok multifunkčný Original, 400 ml</NAME>
+    <SHORT_DESCRIPTION>Sprej proti prachu na rôzne povrchy, 400 ml. Čistí a chráni nábytok, elektroniku aj sklo.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p dir="ltr"&gt;Univerzálny sprej Pronto Multi Surface odstraňuje prach a odtlačky prstov z dreva, plastov, skla, kovu či obrazoviek. Nezanecháva šmuhy a spomaľuje opätovné usádzanie prachu. Jeden sprej na väčšinu povrchov v domácnosti aj kancelárii.&lt;/p&gt;
+&lt;p dir="ltr"&gt;&lt;strong&gt;Objem:&lt;/strong&gt; 400 ml&lt;br&gt;&lt;strong&gt;Určenie:&lt;/strong&gt; rôzne povrchy&lt;/p&gt;</DESCRIPTION>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CODE>-PC49540280024231800</CODE>
+    <EAN>5000204151503</EAN>
+    <CATEGORIES>
+      <CATEGORY>Čistiace prostriedky &gt; Čističe podláh</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/7/76b06ad7448099-pronto-spray-do-mebli-400ml.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY>
+        <NAME>Počet kusov v kartóne</NAME>
+        <VALUE>12</VALUE>
+      </TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <FLAGS>
+      <FLAG>
+        <CODE>new</CODE>
+        <ACTIVE>0</ACTIVE>
+      </FLAG>
+    </FLAGS>
+    <VISIBILITY>visible</VISIBILITY>
+    <CURRENCY>EUR</CURRENCY>
+    <PRICE>4.28</PRICE>
+    <STOCK>
+      <WAREHOUSES>
+        <WAREHOUSE>
+          <NAME>Predvolený sklad</NAME>
+          <VALUE>300</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -69582,7 +68962,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>77</VALUE>
+          <VALUE>76</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -69884,7 +69264,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>93</VALUE>
+          <VALUE>63</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
