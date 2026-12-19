@@ -60,7 +60,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1491</VALUE>
+          <VALUE>1461</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -124,7 +124,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>978</VALUE>
+          <VALUE>924</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -188,7 +188,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>25381</VALUE>
+          <VALUE>25219</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -249,7 +249,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1757</VALUE>
+          <VALUE>1744</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -313,7 +313,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>3141</VALUE>
+          <VALUE>3121</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -377,7 +377,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>9544</VALUE>
+          <VALUE>9394</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -442,7 +442,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>5310</VALUE>
+          <VALUE>5268</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -570,7 +570,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>13562</VALUE>
+          <VALUE>13154</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -696,7 +696,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>2112</VALUE>
+          <VALUE>2092</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -1018,7 +1018,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>2175</VALUE>
+          <VALUE>2145</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -1146,7 +1146,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>19377</VALUE>
+          <VALUE>19197</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -1740,7 +1740,7 @@
     <ITEM_TYPE>product</ITEM_TYPE>
     <UNIT>ks</UNIT>
     <CODE>-PC49540280023131669</CODE>
-    <EAN>8588008433652,8586028380468</EAN>
+    <EAN>8588008433652</EAN>
     <CATEGORIES>
       <CATEGORY>Upratovacie pomôcky &gt; Mopy a príslušenstvo</CATEGORY>
     </CATEGORIES>
@@ -1841,7 +1841,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>330</VALUE>
+          <VALUE>306</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -1903,7 +1903,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>577</VALUE>
+          <VALUE>553</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -1965,7 +1965,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>163</VALUE>
+          <VALUE>139</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -2027,7 +2027,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>220</VALUE>
+          <VALUE>196</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -2526,7 +2526,71 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>180</VALUE>
+          <VALUE>230</VALUE>
+        </WAREHOUSE>
+      </WAREHOUSES>
+    </STOCK>
+    <AVAILABILITY>Na sklade</AVAILABILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>HP Expert tablety do pisoára Borovica, 1 kg</NAME>
+    <SHORT_DESCRIPTION>Vonné tablety do pisoárov s vôňou borovice, balenie 1 kg. Bránia usadzovaniu vodného kameňa, potláčajú zápach a udržiavajú pisoár priechodný. Určené pre prevádzky s vysokou návštevnosťou.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Expert tablety do WC pisoárov s vôňou borovice v ekonomickom balení 1 kg. Vkladajú sa priamo do pisoára, kde sa postupne rozpúšťajú a pôsobia pri každom spláchnutí.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Proti zápachu aj vodnému kameňu&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Zloženie potláča vznik nepríjemného zápachu a zároveň bráni usadzovaniu vodného kameňa v odtoku, takže pisoár zostáva dlhšie priechodný a čistý.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Pre prevádzky s vysokou návštevnosťou&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Balenie 1 kg vystačí na dlhšie obdobie a je určené pre reštaurácie, hotely, úrady, školy a ďalšie prevádzky s verejnými toaletami.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vlastnosti:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Balenie 1 kg — ekonomické pre prevádzky&lt;/li&gt;
+&lt;li&gt;Vôňa borovice&lt;/li&gt;
+&lt;li&gt;Potláča zápach v pisoári&lt;/li&gt;
+&lt;li&gt;Bráni usadzovaniu vodného kameňa&lt;/li&gt;
+&lt;li&gt;Pôsobí pri každom spláchnutí&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Hmotnosť:&lt;/strong&gt; 1 kg&lt;br&gt;&lt;strong&gt;Vôňa:&lt;/strong&gt; borovica&lt;br&gt;&lt;strong&gt;Určenie:&lt;/strong&gt; WC pisoáre&lt;/p&gt;</DESCRIPTION>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CODE>-PC49540280023131738</CODE>
+    <EAN>8588002338045</EAN>
+    <CATEGORIES>
+      <CATEGORY>Čistiace prostriedky &gt; WC, kúpeľňa a sanita</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/5/56ada52dac1971-hf-20261022-181305-eaf3c24b-a150-4bb8-9cbc-c2ce8b94046e.png</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY>
+        <NAME>Počet kusov v kartóne</NAME>
+        <VALUE>10</VALUE>
+      </TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <RELATED_PRODUCTS>
+      <CODE>-PC49540280023131649</CODE>
+      <CODE>-PC49540280023141883</CODE>
+      <CODE>-PC49540280023131850</CODE>
+    </RELATED_PRODUCTS>
+    <ALTERNATIVE_PRODUCTS>
+      <CODE>-PC49540280023132190</CODE>
+      <CODE>-PC49540280023132234</CODE>
+      <CODE>-PC49540280023132235</CODE>
+      <CODE>-PC49540280023132366</CODE>
+      <CODE>-PC49540280023141890</CODE>
+    </ALTERNATIVE_PRODUCTS>
+    <FLAGS>
+      <FLAG>
+        <CODE>new</CODE>
+        <ACTIVE>0</ACTIVE>
+      </FLAG>
+    </FLAGS>
+    <VISIBILITY>visible</VISIBILITY>
+    <CURRENCY>EUR</CURRENCY>
+    <PRICE>5.78</PRICE>
+    <STOCK>
+      <WAREHOUSES>
+        <WAREHOUSE>
+          <NAME>Predvolený sklad</NAME>
+          <VALUE>800</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -2905,7 +2969,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>78514</VALUE>
+          <VALUE>78434</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -2971,7 +3035,73 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1115</VALUE>
+          <VALUE>3431</VALUE>
+        </WAREHOUSE>
+      </WAREHOUSES>
+    </STOCK>
+    <AVAILABILITY>Na sklade</AVAILABILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>HP Ajax univerzálny čistič na podlahy a povrchy Floral Fiesta Flower of Spring, 1 l</NAME>
+    <SHORT_DESCRIPTION>Univerzálny čistiaci prostriedok Ajax Floral Fiesta Flower of Spring na podlahy a umývateľné povrchy. Odstraňuje nečistoty aj mastnotu, nezanecháva šmuhy a netreba ho oplachovať. Vôňa jarných kvetov. Objem 1 l.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Univerzálny čistiaci prostriedok Ajax Floral Fiesta Flower of Spring na podlahy a všetky umývateľné povrchy. Účinne odstraňuje bežné nečistoty aj mastnotu a zanecháva povrchy čisté, bez šmúh a s vôňou jarných kvetov.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vôňa a účinok&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Svieža vôňa jarných kvetov, ktorá po upratovaní prevonia celú miestnosť.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Použitie a dávkovanie&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Na bežné upratovanie stačí pridať približne jeden uzáver do 5 litrov vody. Na odolnejšie nečistoty naneste prostriedok neriedený na navlhčenú handru alebo špongiu a povrch utrite. Povrchy nie je potrebné oplachovať.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vlastnosti:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Univerzálny — podlahy, obklady, dvere aj umývateľný nábytok&lt;/li&gt;
+&lt;li&gt;Čistí bez šmúh a nevyžaduje oplachovanie&lt;/li&gt;
+&lt;li&gt;Koncentrovaný — na vedro vody stačí malé množstvo&lt;/li&gt;
+&lt;li&gt;Vôňa jarných kvetov, ktorá v miestnosti vydrží aj po upratovaní&lt;/li&gt;
+&lt;li&gt;Vhodný do domácnosti, kancelárie aj do prevádzky&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Objem:&lt;/strong&gt; 1 l&lt;br&gt;&lt;strong&gt;Typ:&lt;/strong&gt; univerzálny čistiaci prostriedok&lt;br&gt;&lt;strong&gt;Balenie:&lt;/strong&gt; 1 ks&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Ajax</MANUFACTURER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CODE>-PC49540280023131827</CODE>
+    <EAN>5900273472939,08718951665316</EAN>
+    <CATEGORIES>
+      <CATEGORY>Čistiace prostriedky &gt; Univerzálne čističe</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/5/56928490b27edb-254210005859-0.jpeg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY>
+        <NAME>Počet kusov na palete</NAME>
+        <VALUE>600</VALUE>
+      </TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <RELATED_PRODUCTS>
+      <CODE>-PC49540280023132058</CODE>
+      <CODE>-PC49540280023141883</CODE>
+      <CODE>-PC49540280023132225</CODE>
+      <CODE>-PC49540280023132175</CODE>
+    </RELATED_PRODUCTS>
+    <ALTERNATIVE_PRODUCTS>
+      <CODE>-PC49540280023131824</CODE>
+      <CODE>-PC49540280023131825</CODE>
+      <CODE>-PC49540280023131826</CODE>
+      <CODE>-PC49540280023132102</CODE>
+      <CODE>-PC49540280023132104</CODE>
+    </ALTERNATIVE_PRODUCTS>
+    <FLAGS>
+      <FLAG>
+        <CODE>new</CODE>
+        <ACTIVE>0</ACTIVE>
+      </FLAG>
+    </FLAGS>
+    <VISIBILITY>visible</VISIBILITY>
+    <CURRENCY>EUR</CURRENCY>
+    <PRICE>2.09</PRICE>
+    <STOCK>
+      <WAREHOUSES>
+        <WAREHOUSE>
+          <NAME>Predvolený sklad</NAME>
+          <VALUE>1800</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -3482,7 +3612,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>16298</VALUE>
+          <VALUE>16176</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -3929,7 +4059,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1815</VALUE>
+          <VALUE>1800</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -4048,7 +4178,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>435</VALUE>
+          <VALUE>415</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -4991,14 +5121,14 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>2570</VALUE>
+          <VALUE>2530</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>HP Obrúsok 1vr Gastro biely, 33 x 33 cm, 100 ks</NAME>
+    <NAME>HP Obrúsok 1vr Gastro biely, 33 x 33 cm, 180 g, 100 ks</NAME>
     <SHORT_DESCRIPTION>Papierové servítky biele, jednovrstvové, rozmer 33 × 33 cm, balenie 100 ks. Jednovrstvové prevedenie je cenovo najvýhodnejšie — vhodné tam, kde sa servítky spotrebujú vo veľkých množstvách.</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Papierové servítky biele Gastro 1vr 33x33cm 100ks sú jednovrstvové papierové servítky s rozmerom 33 × 33 cm. Jednovrstvové prevedenie je cenovo najvýhodnejšie — vhodné tam, kde sa servítky spotrebujú vo veľkých množstvách.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Kde ich využijete&lt;/strong&gt;&lt;/p&gt;
@@ -5055,7 +5185,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>928</VALUE>
+          <VALUE>5038</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -5238,7 +5368,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>128</VALUE>
+          <VALUE>178</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -5302,7 +5432,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>234</VALUE>
+          <VALUE>334</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -5424,7 +5554,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>598</VALUE>
+          <VALUE>596</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -5631,7 +5761,7 @@
     <ITEM_TYPE>product</ITEM_TYPE>
     <UNIT>ks</UNIT>
     <CODE>-PC49640280023131792</CODE>
-    <EAN>8588004935020,8588004935013</EAN>
+    <EAN>8588004935020,8588004935013,0662169327819</EAN>
     <CATEGORIES>
       <CATEGORY>Papierový program &gt; Papierové utierky a obrúsky</CATEGORY>
     </CATEGORIES>
@@ -5669,7 +5799,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1776</VALUE>
+          <VALUE>4366</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -5989,7 +6119,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>58</VALUE>
+          <VALUE>238</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -6054,7 +6184,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>719</VALUE>
+          <VALUE>597</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -6118,7 +6248,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>9891</VALUE>
+          <VALUE>9779</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -6182,7 +6312,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>11509</VALUE>
+          <VALUE>11477</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -6310,7 +6440,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>11333</VALUE>
+          <VALUE>11321</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -6375,7 +6505,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1041</VALUE>
+          <VALUE>1009</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -6440,7 +6570,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>192</VALUE>
+          <VALUE>178</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -6505,7 +6635,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>173</VALUE>
+          <VALUE>245</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -6697,7 +6827,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>203</VALUE>
+          <VALUE>178</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -6825,7 +6955,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>547</VALUE>
+          <VALUE>597</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -6889,7 +7019,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>585</VALUE>
+          <VALUE>635</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -7440,7 +7570,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>234</VALUE>
+          <VALUE>223</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -7569,7 +7699,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>92</VALUE>
+          <VALUE>80</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -7640,6 +7770,72 @@
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <NAME>HP Ajax univerzálny čistič na podlahy a povrchy Floral Fiesta Lilac Breeze, 1 l</NAME>
+    <SHORT_DESCRIPTION>Univerzálny čistiaci prostriedok Ajax Floral Fiesta Lilac Breeze na podlahy a umývateľné povrchy. Odstraňuje nečistoty aj mastnotu, nezanecháva šmuhy a netreba ho oplachovať. Vôňa orgovánu. Objem 1 l.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Univerzálny čistiaci prostriedok Ajax Floral Fiesta Lilac Breeze na podlahy a všetky umývateľné povrchy. Účinne odstraňuje bežné nečistoty aj mastnotu a zanecháva povrchy čisté, bez šmúh a s vôňou orgovánu.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vôňa a účinok&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Kvetinová vôňa orgovánu, ktorá zanechá v miestnosti príjemný jarný dojem.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Použitie a dávkovanie&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Na bežné upratovanie stačí pridať približne jeden uzáver do 5 litrov vody. Na odolnejšie nečistoty naneste prostriedok neriedený na navlhčenú handru alebo špongiu a povrch utrite. Povrchy nie je potrebné oplachovať.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vlastnosti:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Univerzálny — podlahy, obklady, dvere aj umývateľný nábytok&lt;/li&gt;
+&lt;li&gt;Čistí bez šmúh a nevyžaduje oplachovanie&lt;/li&gt;
+&lt;li&gt;Koncentrovaný — na vedro vody stačí malé množstvo&lt;/li&gt;
+&lt;li&gt;Vôňa orgovánu, ktorá v miestnosti vydrží aj po upratovaní&lt;/li&gt;
+&lt;li&gt;Vhodný do domácnosti, kancelárie aj do prevádzky&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Objem:&lt;/strong&gt; 1 l&lt;br&gt;&lt;strong&gt;Typ:&lt;/strong&gt; univerzálny čistiaci prostriedok&lt;br&gt;&lt;strong&gt;Balenie:&lt;/strong&gt; 1 ks&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Ajax</MANUFACTURER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CODE>-PC49540280023132102</CODE>
+    <EAN>5900273462213,08718951664975</EAN>
+    <CATEGORIES>
+      <CATEGORY>Čistiace prostriedky &gt; Univerzálne čističe</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/w/w6928490b12e93-254210005857-0.jpeg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY>
+        <NAME>Počet kusov na palete</NAME>
+        <VALUE>600</VALUE>
+      </TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <RELATED_PRODUCTS>
+      <CODE>-PC49540280023132058</CODE>
+      <CODE>-PC49540280023141883</CODE>
+      <CODE>-PC49540280023132225</CODE>
+      <CODE>-PC49540280023132175</CODE>
+    </RELATED_PRODUCTS>
+    <ALTERNATIVE_PRODUCTS>
+      <CODE>-PC49540280023131824</CODE>
+      <CODE>-PC49540280023131825</CODE>
+      <CODE>-PC49540280023131826</CODE>
+      <CODE>-PC49540280023131827</CODE>
+      <CODE>-PC49540280023132104</CODE>
+    </ALTERNATIVE_PRODUCTS>
+    <FLAGS>
+      <FLAG>
+        <CODE>new</CODE>
+        <ACTIVE>0</ACTIVE>
+      </FLAG>
+    </FLAGS>
+    <VISIBILITY>visible</VISIBILITY>
+    <CURRENCY>EUR</CURRENCY>
+    <PRICE>2.09</PRICE>
+    <STOCK>
+      <WAREHOUSES>
+        <WAREHOUSE>
+          <NAME>Predvolený sklad</NAME>
+          <VALUE>1822</VALUE>
+        </WAREHOUSE>
+      </WAREHOUSES>
+    </STOCK>
+    <AVAILABILITY>Na sklade</AVAILABILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <NAME>HP Kuchynská utierka bavlnená 50 x 70 cm, 60 g, modrá, 10 ks</NAME>
     <SHORT_DESCRIPTION>Bavlnené kuchynské utierky, rozmer 50 × 70 cm, balenie 10 ks. Savé, prateľné a opakovane použiteľné — na utieranie riadu aj rúk.</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Kuchynská utierka bavlnená modrá 50 x 70 cm, 60 g, 10 ks sú bavlnené utierky do kuchyne s rozmerom 50 × 70 cm, v balení 10 ks. Bavlna dobre saje a nezanecháva na riade vlákna.&lt;/p&gt;
@@ -7698,6 +7894,72 @@
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <NAME>HP Ajax univerzálny čistič na podlahy a povrchy Boost Baking Soda &amp; Lemon, 5 L</NAME>
+    <SHORT_DESCRIPTION>Univerzálny čistiaci prostriedok Ajax Boost Baking Soda &amp; Lemon na podlahy a umývateľné povrchy. Odstraňuje nečistoty aj mastnotu, nezanecháva šmuhy a netreba ho oplachovať. Vôňa sódy bikarbóny a citróna. Objem 5 l.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Univerzálny čistiaci prostriedok Ajax Boost Baking Soda &amp;amp; Lemon na podlahy a všetky umývateľné povrchy. Účinne odstraňuje bežné nečistoty aj mastnotu a zanecháva povrchy čisté, bez šmúh a s vôňou sódy bikarbóny a citróna.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vôňa a účinok&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Sóda bikarbóna pomáha uvoľniť zaschnutú špinu a mastnotu, citrón dodáva povrchom lesk a sviežu vôňu.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Použitie a dávkovanie&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Na bežné upratovanie stačí pridať približne jeden uzáver do 5 litrov vody. Na odolnejšie nečistoty naneste prostriedok neriedený na navlhčenú handru alebo špongiu a povrch utrite. Povrchy nie je potrebné oplachovať.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vlastnosti:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Univerzálny — podlahy, obklady, dvere aj umývateľný nábytok&lt;/li&gt;
+&lt;li&gt;Čistí bez šmúh a nevyžaduje oplachovanie&lt;/li&gt;
+&lt;li&gt;Koncentrovaný — na vedro vody stačí malé množstvo&lt;/li&gt;
+&lt;li&gt;Vôňa sódy bikarbóny a citróna, ktorá v miestnosti vydrží aj po upratovaní&lt;/li&gt;
+&lt;li&gt;Veľké zásobové balenie pre prevádzky s vysokou spotrebou&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Objem:&lt;/strong&gt; 5 l&lt;br&gt;&lt;strong&gt;Typ:&lt;/strong&gt; univerzálny čistiaci prostriedok&lt;br&gt;&lt;strong&gt;Balenie:&lt;/strong&gt; 1 ks&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Ajax</MANUFACTURER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CODE>-PC49540280023132107</CODE>
+    <EAN>8718951190245,08718951609938,48714789087991</EAN>
+    <CATEGORIES>
+      <CATEGORY>Čistiace prostriedky &gt; Univerzálne čističe</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/5/56928490ac6a81-ahr0chm6ly9wawx1bgthlnmzlwnlbnryywwudnnob3n0aw5nlmnsb3vkl3bpbhvsa2ety3ovzmlszxmvaw1hz2vzlziwmjetmdmvmtyxntq4mzezos04nze4otuxmtkwmjq1lmpwzw.jpeg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY>
+        <NAME>Počet kusov na palete</NAME>
+        <VALUE>128</VALUE>
+      </TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <RELATED_PRODUCTS>
+      <CODE>-PC49540280023132058</CODE>
+      <CODE>-PC49540280023141883</CODE>
+      <CODE>-PC49540280023132225</CODE>
+      <CODE>-PC49540280023132175</CODE>
+    </RELATED_PRODUCTS>
+    <ALTERNATIVE_PRODUCTS>
+      <CODE>-PC49540280023132104</CODE>
+      <CODE>-PC49540280023131824</CODE>
+      <CODE>-PC49540280023131825</CODE>
+      <CODE>-PC49540280023131826</CODE>
+      <CODE>-PC49540280023131827</CODE>
+    </ALTERNATIVE_PRODUCTS>
+    <FLAGS>
+      <FLAG>
+        <CODE>new</CODE>
+        <ACTIVE>0</ACTIVE>
+      </FLAG>
+    </FLAGS>
+    <VISIBILITY>visible</VISIBILITY>
+    <CURRENCY>EUR</CURRENCY>
+    <PRICE>8.87</PRICE>
+    <STOCK>
+      <WAREHOUSES>
+        <WAREHOUSE>
+          <NAME>Predvolený sklad</NAME>
+          <VALUE>524</VALUE>
+        </WAREHOUSE>
+      </WAREHOUSES>
+    </STOCK>
+    <AVAILABILITY>Na sklade</AVAILABILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <NAME>HP Kuchynská utierka bavlnená 50 x 70 cm, 60 g, červená, 10 ks</NAME>
     <SHORT_DESCRIPTION>Bavlnené kuchynské utierky, rozmer 50 × 70 cm, balenie 10 ks. Savé, prateľné a opakovane použiteľné — na utieranie riadu aj rúk.</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Kuchynská utierka bavlnená červená 50 x 70 cm, 60 g, 10 ks sú bavlnené utierky do kuchyne s rozmerom 50 × 70 cm, v balení 10 ks. Bavlna dobre saje a nezanecháva na riade vlákna.&lt;/p&gt;
@@ -7750,6 +8012,138 @@
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
           <VALUE>50</VALUE>
+        </WAREHOUSE>
+      </WAREHOUSES>
+    </STOCK>
+    <AVAILABILITY>Na sklade</AVAILABILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>HP Ajax univerzálny čistič na podlahy a povrchy Floral Fiesta Spring Flowers, 5 L</NAME>
+    <SHORT_DESCRIPTION>Univerzálny čistiaci prostriedok Ajax Floral Fiesta Spring Flowers na podlahy a umývateľné povrchy. Odstraňuje nečistoty aj mastnotu, nezanecháva šmuhy a netreba ho oplachovať. Vôňa jarných kvetov. Objem 5 l.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Univerzálny čistiaci prostriedok Ajax Floral Fiesta Spring Flowers na podlahy a všetky umývateľné povrchy. Účinne odstraňuje bežné nečistoty aj mastnotu a zanecháva povrchy čisté, bez šmúh a s vôňou jarných kvetov.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vôňa a účinok&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Svieža vôňa jarných kvetov, ktorá po upratovaní prevonia celú miestnosť.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Použitie a dávkovanie&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Na bežné upratovanie stačí pridať približne jeden uzáver do 5 litrov vody. Na odolnejšie nečistoty naneste prostriedok neriedený na navlhčenú handru alebo špongiu a povrch utrite. Povrchy nie je potrebné oplachovať.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vlastnosti:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Univerzálny — podlahy, obklady, dvere aj umývateľný nábytok&lt;/li&gt;
+&lt;li&gt;Čistí bez šmúh a nevyžaduje oplachovanie&lt;/li&gt;
+&lt;li&gt;Koncentrovaný — na vedro vody stačí malé množstvo&lt;/li&gt;
+&lt;li&gt;Vôňa jarných kvetov, ktorá v miestnosti vydrží aj po upratovaní&lt;/li&gt;
+&lt;li&gt;Veľké zásobové balenie pre prevádzky s vysokou spotrebou&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Objem:&lt;/strong&gt; 5 l&lt;br&gt;&lt;strong&gt;Typ:&lt;/strong&gt; univerzálny čistiaci prostriedok&lt;br&gt;&lt;strong&gt;Balenie:&lt;/strong&gt; 1 ks&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Ajax</MANUFACTURER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CODE>-PC49540280023132110</CODE>
+    <EAN>5900273462350,48714789067474</EAN>
+    <CATEGORIES>
+      <CATEGORY>Čistiace prostriedky &gt; Univerzálne čističe</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/v/v695775ae51f1a-hy103794.jpg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY>
+        <NAME>Počet kusov na palete</NAME>
+        <VALUE>128</VALUE>
+      </TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <RELATED_PRODUCTS>
+      <CODE>-PC49540280023132058</CODE>
+      <CODE>-PC49540280023141883</CODE>
+      <CODE>-PC49540280023132225</CODE>
+      <CODE>-PC49540280023132175</CODE>
+    </RELATED_PRODUCTS>
+    <ALTERNATIVE_PRODUCTS>
+      <CODE>-PC49540280023131824</CODE>
+      <CODE>-PC49540280023131825</CODE>
+      <CODE>-PC49540280023131826</CODE>
+      <CODE>-PC49540280023131827</CODE>
+      <CODE>-PC49540280023132102</CODE>
+    </ALTERNATIVE_PRODUCTS>
+    <FLAGS>
+      <FLAG>
+        <CODE>new</CODE>
+        <ACTIVE>0</ACTIVE>
+      </FLAG>
+    </FLAGS>
+    <VISIBILITY>visible</VISIBILITY>
+    <CURRENCY>EUR</CURRENCY>
+    <PRICE>8.87</PRICE>
+    <STOCK>
+      <WAREHOUSES>
+        <WAREHOUSE>
+          <NAME>Predvolený sklad</NAME>
+          <VALUE>898</VALUE>
+        </WAREHOUSE>
+      </WAREHOUSES>
+    </STOCK>
+    <AVAILABILITY>Na sklade</AVAILABILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <NAME>HP Ajax univerzálny čistič na podlahy a povrchy Floral Fiesta Red Flowers, 5 L</NAME>
+    <SHORT_DESCRIPTION>Univerzálny čistiaci prostriedok Ajax Floral Fiesta Red Flowers na podlahy a umývateľné povrchy. Odstraňuje nečistoty aj mastnotu, nezanecháva šmuhy a netreba ho oplachovať. Vôňa červených kvetov. Objem 5 l.</SHORT_DESCRIPTION>
+    <DESCRIPTION>&lt;p&gt;Univerzálny čistiaci prostriedok Ajax Floral Fiesta Red Flowers na podlahy a všetky umývateľné povrchy. Účinne odstraňuje bežné nečistoty aj mastnotu a zanecháva povrchy čisté, bez šmúh a s vôňou červených kvetov.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vôňa a účinok&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Sýta kvetinová vôňa červených kvetov s dlhou dobou pretrvania.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Použitie a dávkovanie&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Na bežné upratovanie stačí pridať približne jeden uzáver do 5 litrov vody. Na odolnejšie nečistoty naneste prostriedok neriedený na navlhčenú handru alebo špongiu a povrch utrite. Povrchy nie je potrebné oplachovať.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Vlastnosti:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Univerzálny — podlahy, obklady, dvere aj umývateľný nábytok&lt;/li&gt;
+&lt;li&gt;Čistí bez šmúh a nevyžaduje oplachovanie&lt;/li&gt;
+&lt;li&gt;Koncentrovaný — na vedro vody stačí malé množstvo&lt;/li&gt;
+&lt;li&gt;Vôňa červených kvetov, ktorá v miestnosti vydrží aj po upratovaní&lt;/li&gt;
+&lt;li&gt;Veľké zásobové balenie pre prevádzky s vysokou spotrebou&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Objem:&lt;/strong&gt; 5 l&lt;br&gt;&lt;strong&gt;Typ:&lt;/strong&gt; univerzálny čistiaci prostriedok&lt;br&gt;&lt;strong&gt;Balenie:&lt;/strong&gt; 1 ks&lt;/p&gt;</DESCRIPTION>
+    <MANUFACTURER>Ajax</MANUFACTURER>
+    <ITEM_TYPE>product</ITEM_TYPE>
+    <UNIT>ks</UNIT>
+    <CODE>-PC49540280023132111</CODE>
+    <EAN>8714789709383,48714789067337</EAN>
+    <CATEGORIES>
+      <CATEGORY>Čistiace prostriedky &gt; Univerzálne čističe</CATEGORY>
+    </CATEGORIES>
+    <IMAGES>
+      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/a/a6928490b339a5-63768-aja.jpeg</IMAGE>
+    </IMAGES>
+    <TEXT_PROPERTIES>
+      <TEXT_PROPERTY>
+        <NAME>Počet kusov na palete</NAME>
+        <VALUE>128</VALUE>
+      </TEXT_PROPERTY>
+    </TEXT_PROPERTIES>
+    <RELATED_PRODUCTS>
+      <CODE>-PC49540280023132058</CODE>
+      <CODE>-PC49540280023141883</CODE>
+      <CODE>-PC49540280023132225</CODE>
+      <CODE>-PC49540280023132175</CODE>
+    </RELATED_PRODUCTS>
+    <ALTERNATIVE_PRODUCTS>
+      <CODE>-PC49540280023131826</CODE>
+      <CODE>-PC49540280023131824</CODE>
+      <CODE>-PC49540280023131825</CODE>
+      <CODE>-PC49540280023131827</CODE>
+      <CODE>-PC49540280023132102</CODE>
+    </ALTERNATIVE_PRODUCTS>
+    <FLAGS>
+      <FLAG>
+        <CODE>new</CODE>
+        <ACTIVE>0</ACTIVE>
+      </FLAG>
+    </FLAGS>
+    <VISIBILITY>visible</VISIBILITY>
+    <CURRENCY>EUR</CURRENCY>
+    <PRICE>8.87</PRICE>
+    <STOCK>
+      <WAREHOUSES>
+        <WAREHOUSE>
+          <NAME>Predvolený sklad</NAME>
+          <VALUE>1394</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -7935,7 +8329,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>395</VALUE>
+          <VALUE>371</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -7998,7 +8392,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1946</VALUE>
+          <VALUE>2026</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -8246,7 +8640,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>6329</VALUE>
+          <VALUE>6302</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -8448,7 +8842,7 @@
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>HP 3-ply Gastro White Napkin, 1/4-fold, 40 x 40 cm, 250 pieces</NAME>
+    <NAME>HP Obrúsok 3vr Gastro biely, skladanie 1/4, 40 x 40 cm, 250ks</NAME>
     <SHORT_DESCRIPTION>Papierové servítky biele, trojvrstvové, sklad 1/4, balenie 250 ks. Tri vrstvy dodávajú servítke hrúbku a pôsobia reprezentatívne — vhodné na slávnostné stolovanie.</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Papierové servítky biele Gastro 3vr 40x40 1/4 250ks sú trojvrstvové papierové servítky v sklade 1/4. Tri vrstvy dodávajú servítke hrúbku a pôsobia reprezentatívne — vhodné na slávnostné stolovanie.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Kde ich využijete&lt;/strong&gt;&lt;/p&gt;
@@ -8504,7 +8898,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>991</VALUE>
+          <VALUE>990</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -8568,7 +8962,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>5475</VALUE>
+          <VALUE>5306</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -9003,7 +9397,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>425</VALUE>
+          <VALUE>415</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -9067,7 +9461,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>418</VALUE>
+          <VALUE>398</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -9781,7 +10175,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1340</VALUE>
+          <VALUE>1320</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -9909,7 +10303,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>362</VALUE>
+          <VALUE>412</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -9973,7 +10367,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>181</VALUE>
+          <VALUE>231</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -10101,7 +10495,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1893</VALUE>
+          <VALUE>1883</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -10229,7 +10623,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>589</VALUE>
+          <VALUE>349</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -10733,7 +11127,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1978</VALUE>
+          <VALUE>1954</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -10993,7 +11387,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>743</VALUE>
+          <VALUE>753</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -11631,7 +12025,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>2989</VALUE>
+          <VALUE>2908</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -12137,7 +12531,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>19915</VALUE>
+          <VALUE>19895</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -12200,7 +12594,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>16691</VALUE>
+          <VALUE>16391</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -12263,7 +12657,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>44</VALUE>
+          <VALUE>64</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -12329,7 +12723,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>3572</VALUE>
+          <VALUE>3536</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -12460,7 +12854,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>61</VALUE>
+          <VALUE>161</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -12523,7 +12917,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>10650</VALUE>
+          <VALUE>10635</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -13418,7 +13812,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1344</VALUE>
+          <VALUE>1324</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -13484,7 +13878,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>869</VALUE>
+          <VALUE>849</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -13616,7 +14010,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>473</VALUE>
+          <VALUE>469</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -13674,7 +14068,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>457</VALUE>
+          <VALUE>507</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -14368,7 +14762,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1486</VALUE>
+          <VALUE>1386</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -15692,7 +16086,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>427</VALUE>
+          <VALUE>386</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -17112,7 +17506,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>36</VALUE>
+          <VALUE>41</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -18050,7 +18444,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>771</VALUE>
+          <VALUE>783</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -18626,7 +19020,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>898</VALUE>
+          <VALUE>888</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -19005,7 +19399,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>435</VALUE>
+          <VALUE>395</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -19195,7 +19589,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>6188</VALUE>
+          <VALUE>6068</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -19322,7 +19716,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>3605</VALUE>
+          <VALUE>3565</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -19384,7 +19778,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>81115</VALUE>
+          <VALUE>81055</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -19510,7 +19904,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>37874</VALUE>
+          <VALUE>37864</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -19574,7 +19968,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>26700</VALUE>
+          <VALUE>26690</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -19702,7 +20096,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>17175</VALUE>
+          <VALUE>17165</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -19766,7 +20160,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>68531</VALUE>
+          <VALUE>68331</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -20022,7 +20416,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>15214</VALUE>
+          <VALUE>15204</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -20334,7 +20728,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>14129</VALUE>
+          <VALUE>14029</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -20391,7 +20785,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>2674</VALUE>
+          <VALUE>2634</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -21091,7 +21485,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>3884</VALUE>
+          <VALUE>3848</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -21219,7 +21613,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>3134</VALUE>
+          <VALUE>3132</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -21411,7 +21805,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1824</VALUE>
+          <VALUE>1812</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -21539,7 +21933,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>3246</VALUE>
+          <VALUE>3234</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -21603,7 +21997,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1868</VALUE>
+          <VALUE>1856</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -21987,7 +22381,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1186</VALUE>
+          <VALUE>1236</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -22051,7 +22445,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>3377</VALUE>
+          <VALUE>3427</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -22243,7 +22637,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>7409</VALUE>
+          <VALUE>7404</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -22819,7 +23213,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>849</VALUE>
+          <VALUE>847</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -23443,7 +23837,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>6918</VALUE>
+          <VALUE>6898</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -23597,7 +23991,7 @@
     <ITEM_TYPE>product</ITEM_TYPE>
     <UNIT>ks</UNIT>
     <CODE>-PC49540280023132375</CODE>
-    <EAN>0662169324818</EAN>
+    <EAN>0662169324818,0662169324337</EAN>
     <CATEGORIES>
       <CATEGORY>Upratovacie pomôcky &gt; Rukavice</CATEGORY>
     </CATEGORIES>
@@ -24621,7 +25015,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>238</VALUE>
+          <VALUE>236</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -25820,7 +26214,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>132</VALUE>
+          <VALUE>108</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -25953,7 +26347,7 @@
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>HP Handra na podlahu netkaná bavlna 50 x 60cm</NAME>
+    <NAME>HP Handra na podlahu netkaná bavlna 50 x 60 cm</NAME>
     <SHORT_DESCRIPTION>Handra na podlahu z materiálu tkaná, rozmer 50 × 60 cm. Tkaná štruktúra je pevná, dobre saje a znesie opakované pranie aj žmýkanie.</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Handra na podlahu netkaná bavlna 50 x 60cm, 1 ks je handra na mokré aj suché stieranie podláh s rozmerom 50 × 60 cm. Tkaná štruktúra je pevná, dobre saje a znesie opakované pranie aj žmýkanie.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Kde ju využijete&lt;/strong&gt;&lt;/p&gt;
@@ -26135,7 +26529,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>68979</VALUE>
+          <VALUE>69029</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -26589,7 +26983,7 @@
     <ITEM_TYPE>product</ITEM_TYPE>
     <UNIT>ks</UNIT>
     <CODE>-PC49540280023133280</CODE>
-    <EAN>8586028381038</EAN>
+    <EAN>8586028382424</EAN>
     <CATEGORIES>
       <CATEGORY>Upratovacie pomôcky &gt; Mopy a príslušenstvo</CATEGORY>
     </CATEGORIES>
@@ -27204,7 +27598,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>112403</VALUE>
+          <VALUE>112353</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -28317,7 +28711,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>985</VALUE>
+          <VALUE>983</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -28379,7 +28773,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>995</VALUE>
+          <VALUE>993</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -28693,7 +29087,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>11492</VALUE>
+          <VALUE>11542</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -28757,7 +29151,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>6251</VALUE>
+          <VALUE>6241</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -28821,7 +29215,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>6723</VALUE>
+          <VALUE>6773</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -28885,7 +29279,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>4176</VALUE>
+          <VALUE>4226</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -29458,7 +29852,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>340</VALUE>
+          <VALUE>338</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -30731,7 +31125,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>41</VALUE>
+          <VALUE>39</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -31196,7 +31590,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>6</VALUE>
+          <VALUE>5</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -31225,7 +31619,7 @@
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>81</VALUE>
+          <VALUE>69</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -31679,7 +32073,7 @@ Technológia DynamicFit™ zabezpečuje prirodzené prispôsobenie sa tvaru tela
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>73</VALUE>
+          <VALUE>70</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -31982,7 +32376,7 @@ Technológia DynamicFit™ zabezpečuje prirodzené prispôsobenie sa tvaru tela
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>25</VALUE>
+          <VALUE>13</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -34039,7 +34433,7 @@ Varianta - Prsné</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>30</VALUE>
+          <VALUE>29</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -34876,7 +35270,7 @@ Varianta - Prsné</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>43</VALUE>
+          <VALUE>19</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -36389,7 +36783,7 @@ Mydlá</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>27</VALUE>
+          <VALUE>26</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -36636,7 +37030,7 @@ Mydlá</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>15</VALUE>
+          <VALUE>10</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -39438,7 +39832,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>6</VALUE>
+          <VALUE>5</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -41110,7 +41504,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>63</VALUE>
+          <VALUE>72</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -41141,7 +41535,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>2</VALUE>
+          <VALUE>1</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -41265,7 +41659,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>13</VALUE>
+          <VALUE>12</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -41755,7 +42149,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>60</VALUE>
+          <VALUE>59</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -44797,7 +45191,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>161</VALUE>
+          <VALUE>160</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -48333,7 +48727,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>24</VALUE>
+          <VALUE>22</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -49694,7 +50088,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>19</VALUE>
+          <VALUE>18</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -50903,7 +51297,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>14</VALUE>
+          <VALUE>2</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -52651,7 +53045,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>6</VALUE>
+          <VALUE>5</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -53140,7 +53534,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>9</VALUE>
+          <VALUE>8</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -53418,7 +53812,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>13</VALUE>
+          <VALUE>11</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -53539,7 +53933,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>14</VALUE>
+          <VALUE>13</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -54157,7 +54551,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>413</VALUE>
+          <VALUE>411</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -54761,7 +55155,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>19</VALUE>
+          <VALUE>18</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -54824,7 +55218,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>25</VALUE>
+          <VALUE>24</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -55264,7 +55658,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>27</VALUE>
+          <VALUE>17</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -55455,7 +55849,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>36</VALUE>
+          <VALUE>35</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -55581,7 +55975,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>60</VALUE>
+          <VALUE>59</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -57425,7 +57819,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>22</VALUE>
+          <VALUE>20</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -57552,68 +57946,6 @@ Francúzsko</DESCRIPTION>
     <AVAILABILITY>Na sklade</AVAILABILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <NAME>HP Citra čistiaci prášok s vôňou kvetín lily violet 400 g</NAME>
-    <SHORT_DESCRIPTION>Abrazívny čistiaci prášok Citra, 400 g. Jemné brúsne častice odstránia pripáleniny, mastnotu a usadené nečistoty tam, kde tekuté čističe nestačia. Vôňa ľalie a fialky.</SHORT_DESCRIPTION>
-    <DESCRIPTION>&lt;p&gt;Citra je tradičný abrazívny čistiaci prášok v balení 400 g. Kombinuje mechanický účinok jemných brúsnych častíc s čistiacimi zložkami, ktoré rozkladajú mastnotu a uvoľňujú usadené nečistoty.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Na čo si poradí&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Variant s jemnou kvetinovou vôňou ľalie a fialky namiesto klasického citróna. Odstráni pripáleniny z hrncov a plechov, mastnotu zo sporáka aj usadeniny z drezu a sanity.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Ako ho použiť&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Nasypte prášok na navlhčený povrch alebo špongiu, jemne pretrite a opláchnite vodou. Nepoužívajte na lesklé a citlivé povrchy, ktoré sa dajú ľahko poškriabať.&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Vlastnosti:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Balenie 400 g&lt;/li&gt;
-&lt;li&gt;Jemné brúsne častice na odolné nečistoty&lt;/li&gt;
-&lt;li&gt;Účinný na pripáleniny, mastnotu a usadeniny&lt;/li&gt;
-&lt;li&gt;Vôňa ľalie a fialky&lt;/li&gt;
-&lt;li&gt;Prevedenie: klasické balenie&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Hmotnosť:&lt;/strong&gt; 400 g&lt;br&gt;&lt;strong&gt;Vôňa:&lt;/strong&gt; ľalie a fialky&lt;br&gt;&lt;strong&gt;Typ:&lt;/strong&gt; abrazívny čistiaci prášok&lt;/p&gt;</DESCRIPTION>
-    <MANUFACTURER>Citra</MANUFACTURER>
-    <ITEM_TYPE>product</ITEM_TYPE>
-    <UNIT>ks</UNIT>
-    <CODE>-PC49540280023141824</CODE>
-    <EAN>8585003920309</EAN>
-    <CATEGORIES>
-      <CATEGORY>Čistiace prostriedky &gt; Abrazívne čističe a pasty</CATEGORY>
-    </CATEGORIES>
-    <IMAGES>
-      <IMAGE>https://inmediaclean.s26.cdn-upgates.com/s/s6a58b314cd9e2-254110005394-0.jpg</IMAGE>
-    </IMAGES>
-    <TEXT_PROPERTIES>
-      <TEXT_PROPERTY>
-        <NAME>Počet kusov v kartóne</NAME>
-        <VALUE>24</VALUE>
-      </TEXT_PROPERTY>
-    </TEXT_PROPERTIES>
-    <RELATED_PRODUCTS>
-      <CODE>-PC49540280023141883</CODE>
-      <CODE>-PC49540280023132058</CODE>
-      <CODE>-PC49540280023131749</CODE>
-    </RELATED_PRODUCTS>
-    <ALTERNATIVE_PRODUCTS>
-      <CODE>-PC49540280023141826</CODE>
-      <CODE>-PC495502001</CODE>
-    </ALTERNATIVE_PRODUCTS>
-    <FLAGS>
-      <FLAG>
-        <CODE>new</CODE>
-        <ACTIVE>0</ACTIVE>
-      </FLAG>
-    </FLAGS>
-    <VISIBILITY>visible</VISIBILITY>
-    <CURRENCY>EUR</CURRENCY>
-    <PRICE>2.39</PRICE>
-    <STOCK>
-      <WAREHOUSES>
-        <WAREHOUSE>
-          <NAME>Predvolený sklad</NAME>
-          <VALUE>28</VALUE>
-        </WAREHOUSE>
-      </WAREHOUSES>
-    </STOCK>
-    <AVAILABILITY>Na sklade</AVAILABILITY>
-  </SHOPITEM>
-  <SHOPITEM>
     <NAME>HP Fixinela práškový čistič 400 g</NAME>
     <SHORT_DESCRIPTION>Fixinela práškový čistič 400 g — abrazívny práškový čistič, balenie 400 g. Jemné brúsne častice odstránia mastnotu, usadeniny a pripáleniny tam, kde tekuté čističe nestačia.</SHORT_DESCRIPTION>
     <DESCRIPTION>&lt;p&gt;Fixinela práškový čistič 400 g je abrazívny práškový čistič v balení 400 g. Patrí do radu Fixinela, ktorý sa dlhodobo osvedčil pri odolných nečistotách v domácnosti aj v prevádzke.&lt;/p&gt;
@@ -57671,7 +58003,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>953</VALUE>
+          <VALUE>935</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -57848,7 +58180,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>4</VALUE>
+          <VALUE>2</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -58217,7 +58549,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>50</VALUE>
+          <VALUE>40</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -58281,7 +58613,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>14</VALUE>
+          <VALUE>9</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -58849,7 +59181,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>831</VALUE>
+          <VALUE>879</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -58912,7 +59244,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>567</VALUE>
+          <VALUE>593</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -59231,7 +59563,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>219</VALUE>
+          <VALUE>225</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -59598,7 +59930,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>331</VALUE>
+          <VALUE>390</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -59663,7 +59995,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>234</VALUE>
+          <VALUE>231</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -59791,7 +60123,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>169</VALUE>
+          <VALUE>159</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -59917,7 +60249,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>468</VALUE>
+          <VALUE>469</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -60462,7 +60794,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>176</VALUE>
+          <VALUE>182</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -60618,7 +60950,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>316</VALUE>
+          <VALUE>321</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -60714,7 +61046,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>6</VALUE>
+          <VALUE>5</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -60874,7 +61206,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>495</VALUE>
+          <VALUE>471</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -61010,7 +61342,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>244</VALUE>
+          <VALUE>250</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -61049,7 +61381,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>170</VALUE>
+          <VALUE>176</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -61081,7 +61413,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>32</VALUE>
+          <VALUE>8</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -61203,7 +61535,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>7081</VALUE>
+          <VALUE>7071</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -61267,7 +61599,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1850</VALUE>
+          <VALUE>1845</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -61331,7 +61663,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>931</VALUE>
+          <VALUE>926</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -61523,7 +61855,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>4449</VALUE>
+          <VALUE>4419</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -61715,7 +62047,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1050</VALUE>
+          <VALUE>1383</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -61843,7 +62175,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1722</VALUE>
+          <VALUE>2054</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -61907,7 +62239,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>751</VALUE>
+          <VALUE>917</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -62099,7 +62431,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>1445</VALUE>
+          <VALUE>1453</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -62431,7 +62763,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>94</VALUE>
+          <VALUE>84</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -62495,7 +62827,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>67</VALUE>
+          <VALUE>57</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -62559,7 +62891,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>43</VALUE>
+          <VALUE>33</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -63132,7 +63464,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>40</VALUE>
+          <VALUE>30</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -63256,7 +63588,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>152</VALUE>
+          <VALUE>146</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -63626,7 +63958,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>13159</VALUE>
+          <VALUE>12657</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -63815,7 +64147,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>10453</VALUE>
+          <VALUE>9843</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -64267,7 +64599,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>171</VALUE>
+          <VALUE>141</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -64522,7 +64854,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>103</VALUE>
+          <VALUE>93</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -64763,7 +65095,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>36</VALUE>
+          <VALUE>35</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -65734,7 +66066,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>28988</VALUE>
+          <VALUE>28978</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -65781,7 +66113,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>15765</VALUE>
+          <VALUE>15795</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -65828,7 +66160,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>24269</VALUE>
+          <VALUE>24299</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -66149,7 +66481,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>339</VALUE>
+          <VALUE>326</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -66588,7 +66920,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>61</VALUE>
+          <VALUE>60</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -66636,7 +66968,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>71</VALUE>
+          <VALUE>62</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -67119,7 +67451,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>21</VALUE>
+          <VALUE>19</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -67158,7 +67490,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>136</VALUE>
+          <VALUE>133</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -67191,7 +67523,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>78</VALUE>
+          <VALUE>84</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -67464,7 +67796,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>14</VALUE>
+          <VALUE>19</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -67503,7 +67835,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>48</VALUE>
+          <VALUE>54</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -67692,7 +68024,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>48</VALUE>
+          <VALUE>49</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -67758,7 +68090,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>39</VALUE>
+          <VALUE>40</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -67791,7 +68123,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>36</VALUE>
+          <VALUE>38</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -67824,7 +68156,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>333</VALUE>
+          <VALUE>335</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -67856,7 +68188,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>521</VALUE>
+          <VALUE>511</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -68124,7 +68456,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>5380</VALUE>
+          <VALUE>3700</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -68226,7 +68558,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>134</VALUE>
+          <VALUE>2159</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -68327,7 +68659,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>284</VALUE>
+          <VALUE>282</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -68407,7 +68739,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>146</VALUE>
+          <VALUE>142</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -68487,7 +68819,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>300</VALUE>
+          <VALUE>270</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -68527,7 +68859,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>76</VALUE>
+          <VALUE>56</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
@@ -69230,7 +69562,7 @@ Francúzsko</DESCRIPTION>
       <WAREHOUSES>
         <WAREHOUSE>
           <NAME>Predvolený sklad</NAME>
-          <VALUE>132</VALUE>
+          <VALUE>12</VALUE>
         </WAREHOUSE>
       </WAREHOUSES>
     </STOCK>
